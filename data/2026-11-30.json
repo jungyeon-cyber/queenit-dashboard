@@ -1,0 +1,167 @@
+{
+  "collected_at": "2026-11-30",
+  "appstore": [
+    {
+      "app": "포스티",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "포스티",
+      "platform": "Android",
+      "updated": "2026년 11월 6일",
+      "recent_changes": ""
+    },
+    {
+      "app": "에이블리",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "에이블리",
+      "platform": "Android",
+      "error": "404 Client Error: Not Found for url: https://play.google.com/store/apps/details?id=com.ablyclothes.app&hl=ko"
+    },
+    {
+      "app": "지그재그",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "지그재그",
+      "platform": "Android",
+      "error": "404 Client Error: Not Found for url: https://play.google.com/store/apps/details?id=com.kakaostyle.zigzag&hl=ko"
+    }
+  ],
+  "events": {
+    "posty": [
+      {
+        "title": "지금 가입 시 20% 할인쿠폰을 드려요.쿠폰받기",
+        "url": "https://posty.kr/events/cms/879fa67f-578c-4645-9b66-be2b3063c539",
+        "source": "포스티"
+      }
+    ],
+    "ably": [
+      {
+        "title": "에이블리 기획전",
+        "url": "https://m.a-bly.com/exhibitions",
+        "source": "에이블리",
+        "note": "앱 전용 — 상세 목록은 앱에서 확인"
+      }
+    ],
+    "cm29": [
+      {
+        "title": "Event",
+        "url": "https://www.29cm.co.kr/store/event",
+        "source": "29CM"
+      }
+    ],
+    "wconcept": [
+      {
+        "title": "W컨셉 기획전",
+        "url": "https://www.wconcept.co.kr/Display/eventList",
+        "source": "W컨셉",
+        "note": "앱 전용 — 상세 목록은 앱에서 확인"
+      }
+    ]
+  },
+  "news": {
+    "포스티": [
+      {
+        "title": "'포스티' 인기상품",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VeWY3cE93bTU2T3hJX2lMcUFhWUhCTlRwQjVSTHk4QkpGOEV4UjZmY250RG1HQmxfUkg2X2xFTmE0OGo0VkpQLWFtNlVfSEpEd3M4VGVOZThIblVpbGo3d1R5ekFRQWRoUUpaOVczRGhNcWc?oc=5",
+        "desc": "'포스티' 인기상품&nbsp;&nbsp;어패럴뉴스",
+        "date": "2026-11-16",
+        "brand": "포스티"
+      },
+      {
+        "title": "갑자기 추워졌다… 포스티, 중장년 겨울 아우터 최대 95% 할인",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DN3VrYllUMzBudFB2TjVjSjJtdEY5YWhFTWV6U2lweGI0QjNTOE9scDhMZGN4SUhOWGJ6enFNR29pbmx4bGxUQjhxZXY4RXRo?oc=5",
+        "desc": "갑자기 추워졌다… 포스티, 중장년 겨울 아우터 최대 95% 할인&nbsp;&nbsp;패션비즈",
+        "date": "2026-11-03",
+        "brand": "포스티"
+      },
+      {
+        "title": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGS1Rscy1BdkpZekROcC1ZRXJIYnNuM1lHUno2b1lBZTlGbW5VWlFHZW0zeWVQMWNqR1U1aWJfeW0wTlhvellUZjRHLVlCYXg1eERXZVltQW1NNUQxbG0ydGhiWUM5bjFYZnY0?oc=5",
+        "desc": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입&nbsp;&nbsp;맥스무비",
+        "date": "2026-11-04",
+        "brand": "포스티"
+      }
+    ],
+    "에이블리": [
+      {
+        "title": "에이블리, 패션 넘어 오프라인 체험까지…예약 서비스 거래액 181% 증가",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pQ3J3UE1qSDFmRG1tTElBWkNMNVhBZmxSb08yWGd1clFnaGhvRXN0Rng4TnUya016ZzJMZ1VvbEZ0T2c2alVydUY0UzFzTGlJWFHSAVNBVV95cUxPc21SbzBiVzVvVTgybWh4bUJ4b3diMkh3SnhSZWdwWGNyNGo0V2JleEcxT0J1UmxKSS1lUHlfYzBiNEFxb053SkRmLWFlaW5aNVBhQQ?oc=5",
+        "desc": "에이블리, 패션 넘어 오프라인 체험까지…예약 서비스 거래액 181% 증가&nbsp;&nbsp;서울경제",
+        "date": "2026-11-19",
+        "brand": "에이블리"
+      },
+      {
+        "title": "무신사 IPO에 쏠린 눈…적자 줄인 에이블리·영업익 늘린 웍스아웃",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6cnl5WGZFRnVFQ2tGOFhsWGZNdG5XTjYzMjFpMndPbE0yVGVhME1GVlBLT1pnREdMdVFvR0dyS2dnMC1jN1EzUWdzX2ZFYjFtLVVXdzNQTWtOOEhpaVR3UNIBeEFVX3lxTE9TNlFQZ3F5ck1PV2RCS1F1SktWMEdIT1RvejJWMzNHZXdtTHBrdkJmbk54QnBVTnRhSVFzVnBrTGtHWDFzRGNtOUdWRWJyeFZhYVUxdHpXOUxhcTlEbGpwdmtSWUNyVjA4WWNJVDJ3OEhGVGM4cjNyMw?oc=5",
+        "desc": "무신사 IPO에 쏠린 눈…적자 줄인 에이블리·영업익 늘린 웍스아웃&nbsp;&nbsp;뉴시스",
+        "date": "2026-11-26",
+        "brand": "에이블리"
+      },
+      {
+        "title": "[단독] ‘1000만 패션 플랫폼’ 에이블리, 키즈 시장에 출사표…뷰티·푸드까지 판 넓힌다",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FZUVWUE5udmVCNjhMclpmRGFqNzFqUXBtaHlBbjQ2b2o5NHJuYXp5ejVzb2VYQXlRNFota2M0WEo2d0Q3MVQwYUlfN0xRX3dWNDRNTw?oc=5",
+        "desc": "[단독] ‘1000만 패션 플랫폼’ 에이블리, 키즈 시장에 출사표…뷰티·푸드까지 판 넓힌다&nbsp;&nbsp;이투데이",
+        "date": "2026-11-18",
+        "brand": "에이블리"
+      }
+    ],
+    "지그재그": [
+      {
+        "title": "손님에 'XX년아' 원색적 욕설...지그재그 입점 업체 응대 논란",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LNGxVRVRhZ3N5dXJ0OWxCb3hoWmVrUkZHTXl2MC1KWEtHSVBUdklHLW1rMVFuY0JDWGxpWGdPdTRDZFR0SDhjUHktMUltWDV5ME16c1ZHRzZmRV9yT2ZYd2YtZ01hb0t5VGswMUstMDfSAXRBVV95cUxNc2JodEhDcENFWUZKeUZuSy0zX2IzeU1xYjFlRVppT1VSMDBWdlFteHQzekJNUG9QQk5HeXozZ3M4X2hqZzlJNG0yM3RJV3NKSWwzUUNqakdoak9iazgyUU1kLWVWdkdVd29PTHRveW1YdW1fdg?oc=5",
+        "desc": "손님에 'XX년아' 원색적 욕설...지그재그 입점 업체 응대 논란&nbsp;&nbsp;뉴스워커",
+        "date": "2026-11-27",
+        "brand": "지그재그"
+      },
+      {
+        "title": "지그재그 입점사 성장 돕는 파트너플러스…구독사 32배 늘었다",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CUnVOa2duZkZ3M21IcVVkdW9uZ2lwS005NUlPSVl1dGZ4MjdleURtMVdfUmtzUHBXUURidXZGQ09iRElpdWFaM2hqV1J0clNMSUpZTGxTZmNEYVdlcXJEUGp4UQ?oc=5",
+        "desc": "지그재그 입점사 성장 돕는 파트너플러스…구독사 32배 늘었다&nbsp;&nbsp;쿠키뉴스",
+        "date": "2026-11-29",
+        "brand": "지그재그"
+      },
+      {
+        "title": "지그재그, '블랙프라이데이 직잭팟' 최대 99% 할인 프로모션",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BSjA1RGVHY0lFRzZEWDRaLUNuX0g0YlFNYjZwSXM5cUFGQjZseE1ZNXlTRzdzcVZnMV9xWVZzZHdxVVctdVJtR1RVVWFvYkJJWTVLVGxkYjU3Z9IBVEFVX3lxTE5NUHNtQVRSMFM0anc1dl9PMnJ2R2x0bjVtYWEzR1E0X2NaX1haRVlGXzk0alpuYlhYckpkYms2MkR6cGZzM3hxTjlNTjNqUGRpc21mdw?oc=5",
+        "desc": "지그재그, '블랙프라이데이 직잭팟' 최대 99% 할인 프로모션&nbsp;&nbsp;더팩트",
+        "date": "2026-11-16",
+        "brand": "지그재그"
+      }
+    ],
+    "29CM": [],
+    "W컨셉": [
+      {
+        "title": "신세계몰, 독립 법인 출범...패션 플랫폼 W컨셉 자회사로 둔다 - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NeTZ2amNGQUJUVjAyS2lDa0FjTU9WOUJFY04zZ1Z2RmNPaFdFSVBYOTlIYzVKZS1idTA0S2FocE5DZllKa3lEaEZCSTJCa2ZLV2VpMHg2RTBnYWpELXRtc3RkQXh4Rll6REHSAW9BVV95cUxONThZSWxSSnNlZm55NVo3aFB1TjhOcFJkZERMa1I1Q2ZxTFhZYVY2ZE1yRGJlcy1MVGZnTkV2Z3Y2V3ZiUVlnTzJyNzlRZ2RRRnMtZVFZNlY5SU9kdU9ybEszVWlzTzN1bjhwZ09yRU0?oc=5",
+        "desc": "신세계몰, 독립 법인 출범...패션 플랫폼 W컨셉 자회사로 둔다 - 머니투데이&nbsp;&nbsp;머니투데이",
+        "date": "2026-11-30",
+        "brand": "W컨셉"
+      },
+      {
+        "title": "신세계몰, 12월1일 독립 법인 출범…W컨셉 품고 명품·뷰티 집중",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoLTZiUmpBWC11Z3oxOW1CVThucEJaMEdRdmpYcnpXSnFMQkJMUXBOUzlKSDhpeVhha21fSEUweFpmSUZZdDA2Zm04ajRLeThGNzBKS0d3aXdMSnRv?oc=5",
+        "desc": "신세계몰, 12월1일 독립 법인 출범…W컨셉 품고 명품·뷰티 집중&nbsp;&nbsp;뉴스핌",
+        "date": "2026-11-30",
+        "brand": "W컨셉"
+      },
+      {
+        "title": "신세계몰, SSG닷컴서 독립…'W컨셉' 품는다",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuTUJVaXNSRF9taFN0N2FYWm9HQTQ4cl9zc29wWXhXejFIaTZ0Mm1iZmpzUFA5UkhSbi0zbEdYdDVuU2ctczlQWDhjVDFEZ2xGbktoVVZ6ZlloQ2ozVVBOSDZrSlFqZENTV19KQw?oc=5",
+        "desc": "신세계몰, SSG닷컴서 독립…'W컨셉' 품는다&nbsp;&nbsp;비즈워치",
+        "date": "2026-11-30",
+        "brand": "W컨셉"
+      }
+    ],
+    "무신사": []
+  }
+}
