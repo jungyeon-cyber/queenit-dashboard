@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30",
+  "collected_at": "2026-12-02",
   "appstore": [
     {
       "app": "포스티",
@@ -78,10 +78,10 @@
         "brand": "포스티"
       },
       {
-        "title": "갑자기 추워졌다… 포스티, 중장년 겨울 아우터 최대 95% 할인",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DN3VrYllUMzBudFB2TjVjSjJtdEY5YWhFTWV6U2lweGI0QjNTOE9scDhMZGN4SUhOWGJ6enFNR29pbmx4bGxUQjhxZXY4RXRo?oc=5",
-        "desc": "갑자기 추워졌다… 포스티, 중장년 겨울 아우터 최대 95% 할인&nbsp;&nbsp;패션비즈",
-        "date": "2026-11-03",
+        "title": "포스티, 상반기 결산 페스타 개막… 200개 브랜드 최대 92% 할인",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Qd0VCTklPWldBc3FxbU1ndEhJaTlMVkFwSEFPd19JelplOXRwWVNKWmtqUU9fYUEwbnladmxrUUhfNnRQaHF3cnZDV2ZtVnRJ?oc=5",
+        "desc": "포스티, 상반기 결산 페스타 개막… 200개 브랜드 최대 92% 할인&nbsp;&nbsp;패션비즈",
+        "date": "2026-06-22",
         "brand": "포스티"
       },
       {
@@ -94,6 +94,13 @@
     ],
     "에이블리": [
       {
+        "title": "[단독] ‘1000만 패션 플랫폼’ 에이블리, 키즈 시장에 출사표…뷰티·푸드까지 판 넓힌다",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FZUVWUE5udmVCNjhMclpmRGFqNzFqUXBtaHlBbjQ2b2o5NHJuYXp5ejVzb2VYQXlRNFota2M0WEo2d0Q3MVQwYUlfN0xRX3dWNDRNTw?oc=5",
+        "desc": "[단독] ‘1000만 패션 플랫폼’ 에이블리, 키즈 시장에 출사표…뷰티·푸드까지 판 넓힌다&nbsp;&nbsp;이투데이",
+        "date": "2026-11-19",
+        "brand": "에이블리"
+      },
+      {
         "title": "에이블리, 패션 넘어 오프라인 체험까지…예약 서비스 거래액 181% 증가",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pQ3J3UE1qSDFmRG1tTElBWkNMNVhBZmxSb08yWGd1clFnaGhvRXN0Rng4TnUya016ZzJMZ1VvbEZ0T2c2alVydUY0UzFzTGlJWFHSAVNBVV95cUxPc21SbzBiVzVvVTgybWh4bUJ4b3diMkh3SnhSZWdwWGNyNGo0V2JleEcxT0J1UmxKSS1lUHlfYzBiNEFxb053SkRmLWFlaW5aNVBhQQ?oc=5",
         "desc": "에이블리, 패션 넘어 오프라인 체험까지…예약 서비스 거래액 181% 증가&nbsp;&nbsp;서울경제",
@@ -101,109 +108,80 @@
         "brand": "에이블리"
       },
       {
-        "title": "패션 데이터로 화장품 만든다⋯ 에이블리, 뷰티 PB 색조로 확대",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51V2VJbXVYem92TmRwYnYzM2t5OEtxNG5qT0JCVW1JMnAySjI1Rms2RXdWdjBQSUJZT1d5N0hLQ1FGZTYteWhNQk9kNmFYbEtCRURMTXVOT0x2Zw?oc=5",
-        "desc": "패션 데이터로 화장품 만든다⋯ 에이블리, 뷰티 PB 색조로 확대&nbsp;&nbsp;브릿지경제",
-        "date": "2026-09-16",
-        "brand": "에이블리"
-      },
-      {
-        "title": "에이블리 '패션 창업 학교' 됐다",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tNEhOa1N5ZFZDWlZFX2p6RmFLbUhPZ3k1STkyRWNDclJUcUV5Q2ZXN1c4RXRzNmJCNVJhUmRyMUszUk9oWmQwWDc2Y0praXJ5X0J4Z3NpM3ZiUQ?oc=5",
-        "desc": "에이블리 '패션 창업 학교' 됐다&nbsp;&nbsp;한국경제",
-        "date": "2026-05-01",
+        "title": "패션 플랫폼도 당일배송, 에이블리 ‘오늘도착’ 시작",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkRHBwU191YXNxbHJDbEFfc19RUThtM1pNbWM1SndFb1hDaWFLRlhFVy1iUE1aUjRpOE4yYkhZWnNlRHpNcjZqTQ?oc=5",
+        "desc": "패션 플랫폼도 당일배송, 에이블리 ‘오늘도착’ 시작&nbsp;&nbsp;플래텀(Platum)",
+        "date": "2026-11-12",
         "brand": "에이블리"
       }
     ],
-    "지그재그": [
-      {
-        "title": "지그재그 입점사 성장 돕는 파트너플러스…구독사 32배 늘었다",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CUnVOa2duZkZ3M21IcVVkdW9uZ2lwS005NUlPSVl1dGZ4MjdleURtMVdfUmtzUHBXUURidXZGQ09iRElpdWFaM2hqV1J0clNMSUpZTGxTZmNEYVdlcXJEUGp4UQ?oc=5",
-        "desc": "지그재그 입점사 성장 돕는 파트너플러스…구독사 32배 늘었다&nbsp;&nbsp;쿠키뉴스",
-        "date": "2026-11-29",
-        "brand": "지그재그"
-      },
-      {
-        "title": "지그재그, '블랙프라이데이 직잭팟' 최대 99% 할인 프로모션",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BSjA1RGVHY0lFRzZEWDRaLUNuX0g0YlFNYjZwSXM5cUFGQjZseE1ZNXlTRzdzcVZnMV9xWVZzZHdxVVctdVJtR1RVVWFvYkJJWTVLVGxkYjU3Z9IBVEFVX3lxTE5NUHNtQVRSMFM0anc1dl9PMnJ2R2x0bjVtYWEzR1E0X2NaX1haRVlGXzk0alpuYlhYckpkYms2MkR6cGZzM3hxTjlNTjNqUGRpc21mdw?oc=5",
-        "desc": "지그재그, '블랙프라이데이 직잭팟' 최대 99% 할인 프로모션&nbsp;&nbsp;더팩트",
-        "date": "2026-11-16",
-        "brand": "지그재그"
-      },
-      {
-        "title": "손님에 'XX년아' 원색적 욕설...지그재그 입점 업체 응대 논란",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LNGxVRVRhZ3N5dXJ0OWxCb3hoWmVrUkZHTXl2MC1KWEtHSVBUdklHLW1rMVFuY0JDWGxpWGdPdTRDZFR0SDhjUHktMUltWDV5ME16c1ZHRzZmRV9yT2ZYd2YtZ01hb0t5VGswMUstMDfSAXRBVV95cUxNc2JodEhDcENFWUZKeUZuSy0zX2IzeU1xYjFlRVppT1VSMDBWdlFteHQzekJNUG9QQk5HeXozZ3M4X2hqZzlJNG0yM3RJV3NKSWwzUUNqakdoak9iazgyUU1kLWVWdkdVd29PTHRveW1YdW1fdg?oc=5",
-        "desc": "손님에 'XX년아' 원색적 욕설...지그재그 입점 업체 응대 논란&nbsp;&nbsp;뉴스워커",
-        "date": "2026-11-27",
-        "brand": "지그재그"
-      }
-    ],
+    "지그재그": [],
     "29CM": [
       {
-        "title": "[단독] 무신사 ‘29CM’서 개인정보 3만건 추가 유출",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWSGRyenh4T3ZZaEYzemNMWlRnRFZVZnozWndkZzNvcnJnb0dudXUyS1M2ZVNzRUhWWk1xUWVsZTN6aW5tZXk2c05BODUzRUhrbnZ3TEQ3bzZ5SUVhLVo1eDhJYmtwTEZVcXZqcG5QLTVKQQ?oc=5",
-        "desc": "[단독] 무신사 ‘29CM’서 개인정보 3만건 추가 유출&nbsp;&nbsp;한겨레",
-        "date": "2026-10-06",
+        "title": "무신사 29CM 키즈, 거래액 210% 증가…'2030 여성' 구매 확대",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tcjRxeGFmYlptSF9sOWFneEFKZFRsMUJsbkFHOGtwLUJpcHVQc3UzVGo5ZllPLUVUcklvS3NhT201dWxSUVE0d2UzZ01QYXpqWU5CYjNFVUJkOTdmS0NBYjMwQzBXaGU4cG52Rjg4QUVjdDV3?oc=5",
+        "desc": "무신사 29CM 키즈, 거래액 210% 증가…'2030 여성' 구매 확대&nbsp;&nbsp;파이낸셜포스트",
+        "date": "2026-12-01",
         "brand": "29CM"
       },
       {
-        "title": "29CM, 연중 최대 쇼핑 행사 ‘2026 겨울 이구위크’ 연다… “11일간 패션·홈·키즈 등 3000개 브랜드 총출동”",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhMmsyMzF4cWJqMnh6TThMUi1nNlRnUDBJTDlBTm1Bb1p1eVNkbmlJM3pOWmIxOWFYMTd0Tkl4R1drX3ZidWMtVFJObTVjNjdTejlRLUFqLVBBX1RZTC11QQ?oc=5",
-        "desc": "29CM, 연중 최대 쇼핑 행사 ‘2026 겨울 이구위크’ 연다… “11일간 패션·홈·키즈 등 3000개 브랜드 총출동”&nbsp;&nbsp;무신사",
-        "date": "2026-11-06",
+        "title": "2030 여성 지갑 열었다… 29CM, ‘이구키즈’ 거래액 3배 껑충",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yWjJSMTJaZVZhclRWTUlmVExaNUNZdVpJSTNzeEtNY3ZKenpXSW05VDhPejEyelN1dExSU2dEeHc5Yi13b2tvOUhodkhLNUpj?oc=5",
+        "desc": "2030 여성 지갑 열었다… 29CM, ‘이구키즈’ 거래액 3배 껑충&nbsp;&nbsp;패션비즈",
+        "date": "2026-12-01",
         "brand": "29CM"
       },
       {
-        "title": "무신사 29CM, 9일부터 '2026 겨울 이구위크'…\"최대 86% 할인\"",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QS2ZkNlQ4VXhKRFFuZkxwenpYY3JFenV3Y2dSRHU5enZZZlMzQ0ZJc1lxWkRCdncyTVpkekJsYVhsOURUVnpQVlN5N2ZOZ2VnMGswM2VhUGVnZmPSAWBBVV95cUxPVTJDODlfemlXckd0NHVwZnN6c2toempvTHZ4MmRnU0NaNFhtT1dWOHdadWZxUzRMcUlqdUtTb1dXOEExSEI5ZVVXanlrb1VTVHIwY2FvdFVHU0F1RDRCa2E?oc=5",
-        "desc": "무신사 29CM, 9일부터 '2026 겨울 이구위크'…\"최대 86% 할인\"&nbsp;&nbsp;연합뉴스",
-        "date": "2026-11-06",
+        "title": "29CM '이구키즈', 올해 거래액 전년比 3배…2030 여성 고객 ↑",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JSEtVbEd6d20xTlhoczBqdmtMeVhpd2xXRXV6VzBJVkdiMG9PdlAtalJJSlQyRXYtSFF5eEIxTmpEUDVtcDB2Z29pSVhIYmk3V0ExTHFUdGdpUEI3aUJz?oc=5",
+        "desc": "29CM '이구키즈', 올해 거래액 전년比 3배…2030 여성 고객 ↑&nbsp;&nbsp;뉴스1",
+        "date": "2026-11-30",
         "brand": "29CM"
       }
     ],
     "W컨셉": [
       {
-        "title": "신세계몰, 독립 법인 출범...패션 플랫폼 W컨셉 자회사로 둔다 - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NeTZ2amNGQUJUVjAyS2lDa0FjTU9WOUJFY04zZ1Z2RmNPaFdFSVBYOTlIYzVKZS1idTA0S2FocE5DZllKa3lEaEZCSTJCa2ZLV2VpMHg2RTBnYWpELXRtc3RkQXh4Rll6REHSAW9BVV95cUxONThZSWxSSnNlZm55NVo3aFB1TjhOcFJkZERMa1I1Q2ZxTFhZYVY2ZE1yRGJlcy1MVGZnTkV2Z3Y2V3ZiUVlnTzJyNzlRZ2RRRnMtZVFZNlY5SU9kdU9ybEszVWlzTzN1bjhwZ09yRU0?oc=5",
-        "desc": "신세계몰, 독립 법인 출범...패션 플랫폼 W컨셉 자회사로 둔다 - 머니투데이&nbsp;&nbsp;머니투데이",
+        "title": "패션 넘어 마음·수면까지…W컨셉, 웰니스 전문관 선보인다",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QWUtCcG5sLV96bVU1aldaUTRkQ2RMQU5pdGtJUHNtcjhFS1dPSTJWd1FEVkxaZ05YdXlEQUJLbWJqSWtfTXpLRThvLXlXU01Kbkk1N1BvX1Fva2dwRkRZa0xCZlE4MHpJeTQxdlBtZ0lWZGpIZ3RpWtIBeEFVX3lxTE9QWUtCcG5sLV96bVU1aldaUTRkQ2RMQU5pdGtJUHNtcjhFS1dPSTJWd1FEVkxaZ05YdXlEQUJLbWJqSWtfTXpLRThvLXlXU01Kbkk1N1BvX1Fva2dwRkRZa0xCZlE4MHpJeTQxdlBtZ0lWZGpIZ3RpWg?oc=5",
+        "desc": "패션 넘어 마음·수면까지…W컨셉, 웰니스 전문관 선보인다&nbsp;&nbsp;뉴시스",
+        "date": "2026-12-01",
+        "brand": "W컨셉"
+      },
+      {
+        "title": "옷 팔던 W컨셉, 이제 마음 건강까지 챙긴다…'W웰니스랩' 론칭",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16MjI4c0VOVTJTWmY0RFdtUFFvUU84bktvNnEycVFlU3dPU0Nrc0VUY3ViWkhOcWxmQlNNYnVSMVFSVHpRM3lGUjl2eXFXY1JfZkZzR0NHRmRJQQ?oc=5",
+        "desc": "옷 팔던 W컨셉, 이제 마음 건강까지 챙긴다…'W웰니스랩' 론칭&nbsp;&nbsp;한국경제",
         "date": "2026-11-30",
         "brand": "W컨셉"
       },
       {
-        "title": "신세계몰, 12월1일 독립 법인 출범…W컨셉 품고 명품·뷰티 집중",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoLTZiUmpBWC11Z3oxOW1CVThucEJaMEdRdmpYcnpXSnFMQkJMUXBOUzlKSDhpeVhha21fSEUweFpmSUZZdDA2Zm04ajRLeThGNzBKS0d3aXdMSnRv?oc=5",
-        "desc": "신세계몰, 12월1일 독립 법인 출범…W컨셉 품고 명품·뷰티 집중&nbsp;&nbsp;뉴스핌",
-        "date": "2026-11-30",
-        "brand": "W컨셉"
-      },
-      {
-        "title": "신세계몰, SSG닷컴서 독립…'W컨셉' 품는다",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuTUJVaXNSRF9taFN0N2FYWm9HQTQ4cl9zc29wWXhXejFIaTZ0Mm1iZmpzUFA5UkhSbi0zbEdYdDVuU2ctczlQWDhjVDFEZ2xGbktoVVZ6ZlloQ2ozVVBOSDZrSlFqZENTV19KQw?oc=5",
-        "desc": "신세계몰, SSG닷컴서 독립…'W컨셉' 품는다&nbsp;&nbsp;비즈워치",
-        "date": "2026-11-30",
+        "title": "쿠시먼앤드웨이크필드, W컨셉 도쿄 시부야 팝업 임차자문…K패션 일본 진출 가교",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNEU2NTNSR3Y2TVI0UWRmSHZQUm94aHItYmpPTHI5d1Z1UkJXR3VESTgxQU9LcDJ5cm1CT3BvNk1qaEREU3BYbWhsX1g4ck5fQ285bWRiUktOT2p3eXYxU2FlSTcycE1IblJJaWtyYjlaYTNUN3hJMFJtUncxRXE1VXNaLWw?oc=5",
+        "desc": "쿠시먼앤드웨이크필드, W컨셉 도쿄 시부야 팝업 임차자문…K패션 일본 진출 가교&nbsp;&nbsp;Cushman & Wakefield",
+        "date": "2026-12-01",
         "brand": "W컨셉"
       }
     ],
     "무신사": [
       {
-        "title": "장수 식음료 브랜드, 티셔츠 등 무신사 패션에 들어가다",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yM0JlcXJNS0EtNXJNMW03dk9JeXlBN1ROMUN6d0M0bkN0THdwWFBvR1ZCcklRN0V5dXVCclhRWnFOQjN5MC1lOE9sMHgzaWU1WUxsOUZ6NjFhZXJxclVQY3NxaDVtd3VUc0hKWUdQa29tZw?oc=5",
-        "desc": "장수 식음료 브랜드, 티셔츠 등 무신사 패션에 들어가다&nbsp;&nbsp;프라임경제",
+        "title": "무신사, 프로야구 유니폼 시장 진출하나…키움 새 후원사 유력",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fZTRoTnZoZEJzWDN0NnUxaTBjQWFkVHR3WFNUb095bmFTSU0yNlp0Vmx2c0xRenRzNVlEcVY4RG5zWUFuX2w0VFJGczhVVmtsZGx6VThDdFVkeVdTcHZ2c9IBeEFVX3lxTE1XcGdvNzkwVmZJTVhvd2ZXekNLSVBlYlBtQXRrcW1JZ1BWSUFiSlpKbWp6ejBKYkdpUUZxMjU3Vm1Wcms4dUtMRG5jb2o3UVZZRFlBeVQxREhDMXlUcVRwTDBtY3hBbnhScDJ2bXF0YzFKWDZZNWJQeQ?oc=5",
+        "desc": "무신사, 프로야구 유니폼 시장 진출하나…키움 새 후원사 유력&nbsp;&nbsp;뉴시스",
+        "date": "2026-12-01",
+        "brand": "무신사"
+      },
+      {
+        "title": "[Biz뷰] 오프라인까지 터졌다…무신사, 매출 2조원 정조준",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02ZnlmQVpCSXdaU25qVkRhNjZSZDMyTmVpajVhOGxMTkMzN0xLaFd0ZFExTXpTV1RkT2ZKaG9uRmFRd1duUnVFdWpTbF9VVUgzMFJYMzBEbjI?oc=5",
+        "desc": "[Biz뷰] 오프라인까지 터졌다…무신사, 매출 2조원 정조준&nbsp;&nbsp;뷰어스",
         "date": "2026-11-30",
         "brand": "무신사"
       },
       {
-        "title": "무신사, 설화수·맥 신제품 백화점보다 먼저 출시",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TUmViaWFuUWhOWjZ4U0E5WnlpRkpLM1pOVmlBbWVpbkRUckpxOG9FYXpUR2pHNmprcnpoOUhLQ3k3NUdSX1hDTVFBUjRQQ1U4MmpINDNEQUhIdkNKUDA3cDcwZ1BHTkJD0gFsQVVfeXFMT2JxeS1CQl8yWVBYZGJaanVobk5xaTR4TUdTWFRzZEJWNGJJRWpUUGNUZ2VoRDZubS1jZzZWaExmNUdWWlA1djNrdU0tclRiMHZITzgwbUhwNFBaY3Mxd0hIR29ibzdXaWUzcG9V?oc=5",
-        "desc": "무신사, 설화수·맥 신제품 백화점보다 먼저 출시&nbsp;&nbsp;필드뉴스",
-        "date": "2026-11-30",
-        "brand": "무신사"
-      },
-      {
-        "title": "무신사, 오프라인 100호점·수출 9배 성장…플랫폼 넘어 글로벌 패션 유통망 구축",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00YURWb1NBUzFRNlg1VHdkelM3Vm9nQkQySHhaOWhiTVpnSXg0Z2t0MXJGdnVBeUxtb3lodVZjUXpreFVxRnpQb29oUkwtM1QzMFN4aHRPTjlkUHJpakU3NE14RTRXZXh6Yy1IT093?oc=5",
-        "desc": "무신사, 오프라인 100호점·수출 9배 성장…플랫폼 넘어 글로벌 패션 유통망 구축&nbsp;&nbsp;업코리아",
-        "date": "2026-11-24",
+        "title": "상장 카운트다운…패션 플랫폼 1위의 다음 도전 [무신사 IPO ①]",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSQ0N1UDA1NHlYcjVhTndtb0k0QzlCTHVlaGJPS241N3dhMDlKOUJjeEt6MUU1eTV3VEFseXpWNmJMSi1ETGpPYllobTZHX1VHZFAwTDZpME9nb01tQzlQVDBsZXZOeVd0bXY2NUhHWGYyQzZXdW40cjZJaEM?oc=5",
+        "desc": "상장 카운트다운…패션 플랫폼 1위의 다음 도전 [무신사 IPO ①]&nbsp;&nbsp;한국금융신문",
+        "date": "2026-11-02",
         "brand": "무신사"
       }
     ]

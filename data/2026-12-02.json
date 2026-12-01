@@ -1,0 +1,189 @@
+{
+  "collected_at": "2026-12-02",
+  "appstore": [
+    {
+      "app": "포스티",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "포스티",
+      "platform": "Android",
+      "updated": "2026년 11월 6일",
+      "recent_changes": ""
+    },
+    {
+      "app": "에이블리",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "에이블리",
+      "platform": "Android",
+      "error": "404 Client Error: Not Found for url: https://play.google.com/store/apps/details?id=com.ablyclothes.app&hl=ko"
+    },
+    {
+      "app": "지그재그",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "지그재그",
+      "platform": "Android",
+      "error": "404 Client Error: Not Found for url: https://play.google.com/store/apps/details?id=com.kakaostyle.zigzag&hl=ko"
+    }
+  ],
+  "events": {
+    "posty": [
+      {
+        "title": "지금 가입 시 20% 할인쿠폰을 드려요.쿠폰받기",
+        "url": "https://posty.kr/events/cms/879fa67f-578c-4645-9b66-be2b3063c539",
+        "source": "포스티"
+      }
+    ],
+    "ably": [
+      {
+        "title": "에이블리 기획전",
+        "url": "https://m.a-bly.com/exhibitions",
+        "source": "에이블리",
+        "note": "앱 전용 — 상세 목록은 앱에서 확인"
+      }
+    ],
+    "cm29": [
+      {
+        "title": "Event",
+        "url": "https://www.29cm.co.kr/store/event",
+        "source": "29CM"
+      }
+    ],
+    "wconcept": [
+      {
+        "title": "W컨셉 기획전",
+        "url": "https://www.wconcept.co.kr/Display/eventList",
+        "source": "W컨셉",
+        "note": "앱 전용 — 상세 목록은 앱에서 확인"
+      }
+    ]
+  },
+  "news": {
+    "포스티": [
+      {
+        "title": "'포스티' 인기상품",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VeWY3cE93bTU2T3hJX2lMcUFhWUhCTlRwQjVSTHk4QkpGOEV4UjZmY250RG1HQmxfUkg2X2xFTmE0OGo0VkpQLWFtNlVfSEpEd3M4VGVOZThIblVpbGo3d1R5ekFRQWRoUUpaOVczRGhNcWc?oc=5",
+        "desc": "'포스티' 인기상품&nbsp;&nbsp;어패럴뉴스",
+        "date": "2026-11-16",
+        "brand": "포스티"
+      },
+      {
+        "title": "포스티, 상반기 결산 페스타 개막… 200개 브랜드 최대 92% 할인",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Qd0VCTklPWldBc3FxbU1ndEhJaTlMVkFwSEFPd19JelplOXRwWVNKWmtqUU9fYUEwbnladmxrUUhfNnRQaHF3cnZDV2ZtVnRJ?oc=5",
+        "desc": "포스티, 상반기 결산 페스타 개막… 200개 브랜드 최대 92% 할인&nbsp;&nbsp;패션비즈",
+        "date": "2026-06-22",
+        "brand": "포스티"
+      },
+      {
+        "title": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGS1Rscy1BdkpZekROcC1ZRXJIYnNuM1lHUno2b1lBZTlGbW5VWlFHZW0zeWVQMWNqR1U1aWJfeW0wTlhvellUZjRHLVlCYXg1eERXZVltQW1NNUQxbG0ydGhiWUM5bjFYZnY0?oc=5",
+        "desc": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입&nbsp;&nbsp;맥스무비",
+        "date": "2026-11-04",
+        "brand": "포스티"
+      }
+    ],
+    "에이블리": [
+      {
+        "title": "[단독] ‘1000만 패션 플랫폼’ 에이블리, 키즈 시장에 출사표…뷰티·푸드까지 판 넓힌다",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FZUVWUE5udmVCNjhMclpmRGFqNzFqUXBtaHlBbjQ2b2o5NHJuYXp5ejVzb2VYQXlRNFota2M0WEo2d0Q3MVQwYUlfN0xRX3dWNDRNTw?oc=5",
+        "desc": "[단독] ‘1000만 패션 플랫폼’ 에이블리, 키즈 시장에 출사표…뷰티·푸드까지 판 넓힌다&nbsp;&nbsp;이투데이",
+        "date": "2026-11-19",
+        "brand": "에이블리"
+      },
+      {
+        "title": "에이블리, 패션 넘어 오프라인 체험까지…예약 서비스 거래액 181% 증가",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pQ3J3UE1qSDFmRG1tTElBWkNMNVhBZmxSb08yWGd1clFnaGhvRXN0Rng4TnUya016ZzJMZ1VvbEZ0T2c2alVydUY0UzFzTGlJWFHSAVNBVV95cUxPc21SbzBiVzVvVTgybWh4bUJ4b3diMkh3SnhSZWdwWGNyNGo0V2JleEcxT0J1UmxKSS1lUHlfYzBiNEFxb053SkRmLWFlaW5aNVBhQQ?oc=5",
+        "desc": "에이블리, 패션 넘어 오프라인 체험까지…예약 서비스 거래액 181% 증가&nbsp;&nbsp;서울경제",
+        "date": "2026-11-19",
+        "brand": "에이블리"
+      },
+      {
+        "title": "패션 플랫폼도 당일배송, 에이블리 ‘오늘도착’ 시작",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkRHBwU191YXNxbHJDbEFfc19RUThtM1pNbWM1SndFb1hDaWFLRlhFVy1iUE1aUjRpOE4yYkhZWnNlRHpNcjZqTQ?oc=5",
+        "desc": "패션 플랫폼도 당일배송, 에이블리 ‘오늘도착’ 시작&nbsp;&nbsp;플래텀(Platum)",
+        "date": "2026-11-12",
+        "brand": "에이블리"
+      }
+    ],
+    "지그재그": [],
+    "29CM": [
+      {
+        "title": "무신사 29CM 키즈, 거래액 210% 증가…'2030 여성' 구매 확대",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tcjRxeGFmYlptSF9sOWFneEFKZFRsMUJsbkFHOGtwLUJpcHVQc3UzVGo5ZllPLUVUcklvS3NhT201dWxSUVE0d2UzZ01QYXpqWU5CYjNFVUJkOTdmS0NBYjMwQzBXaGU4cG52Rjg4QUVjdDV3?oc=5",
+        "desc": "무신사 29CM 키즈, 거래액 210% 증가…'2030 여성' 구매 확대&nbsp;&nbsp;파이낸셜포스트",
+        "date": "2026-12-01",
+        "brand": "29CM"
+      },
+      {
+        "title": "2030 여성 지갑 열었다… 29CM, ‘이구키즈’ 거래액 3배 껑충",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yWjJSMTJaZVZhclRWTUlmVExaNUNZdVpJSTNzeEtNY3ZKenpXSW05VDhPejEyelN1dExSU2dEeHc5Yi13b2tvOUhodkhLNUpj?oc=5",
+        "desc": "2030 여성 지갑 열었다… 29CM, ‘이구키즈’ 거래액 3배 껑충&nbsp;&nbsp;패션비즈",
+        "date": "2026-12-01",
+        "brand": "29CM"
+      },
+      {
+        "title": "29CM '이구키즈', 올해 거래액 전년比 3배…2030 여성 고객 ↑",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JSEtVbEd6d20xTlhoczBqdmtMeVhpd2xXRXV6VzBJVkdiMG9PdlAtalJJSlQyRXYtSFF5eEIxTmpEUDVtcDB2Z29pSVhIYmk3V0ExTHFUdGdpUEI3aUJz?oc=5",
+        "desc": "29CM '이구키즈', 올해 거래액 전년比 3배…2030 여성 고객 ↑&nbsp;&nbsp;뉴스1",
+        "date": "2026-11-30",
+        "brand": "29CM"
+      }
+    ],
+    "W컨셉": [
+      {
+        "title": "패션 넘어 마음·수면까지…W컨셉, 웰니스 전문관 선보인다",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QWUtCcG5sLV96bVU1aldaUTRkQ2RMQU5pdGtJUHNtcjhFS1dPSTJWd1FEVkxaZ05YdXlEQUJLbWJqSWtfTXpLRThvLXlXU01Kbkk1N1BvX1Fva2dwRkRZa0xCZlE4MHpJeTQxdlBtZ0lWZGpIZ3RpWtIBeEFVX3lxTE9QWUtCcG5sLV96bVU1aldaUTRkQ2RMQU5pdGtJUHNtcjhFS1dPSTJWd1FEVkxaZ05YdXlEQUJLbWJqSWtfTXpLRThvLXlXU01Kbkk1N1BvX1Fva2dwRkRZa0xCZlE4MHpJeTQxdlBtZ0lWZGpIZ3RpWg?oc=5",
+        "desc": "패션 넘어 마음·수면까지…W컨셉, 웰니스 전문관 선보인다&nbsp;&nbsp;뉴시스",
+        "date": "2026-12-01",
+        "brand": "W컨셉"
+      },
+      {
+        "title": "옷 팔던 W컨셉, 이제 마음 건강까지 챙긴다…'W웰니스랩' 론칭",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16MjI4c0VOVTJTWmY0RFdtUFFvUU84bktvNnEycVFlU3dPU0Nrc0VUY3ViWkhOcWxmQlNNYnVSMVFSVHpRM3lGUjl2eXFXY1JfZkZzR0NHRmRJQQ?oc=5",
+        "desc": "옷 팔던 W컨셉, 이제 마음 건강까지 챙긴다…'W웰니스랩' 론칭&nbsp;&nbsp;한국경제",
+        "date": "2026-11-30",
+        "brand": "W컨셉"
+      },
+      {
+        "title": "쿠시먼앤드웨이크필드, W컨셉 도쿄 시부야 팝업 임차자문…K패션 일본 진출 가교",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNEU2NTNSR3Y2TVI0UWRmSHZQUm94aHItYmpPTHI5d1Z1UkJXR3VESTgxQU9LcDJ5cm1CT3BvNk1qaEREU3BYbWhsX1g4ck5fQ285bWRiUktOT2p3eXYxU2FlSTcycE1IblJJaWtyYjlaYTNUN3hJMFJtUncxRXE1VXNaLWw?oc=5",
+        "desc": "쿠시먼앤드웨이크필드, W컨셉 도쿄 시부야 팝업 임차자문…K패션 일본 진출 가교&nbsp;&nbsp;Cushman & Wakefield",
+        "date": "2026-12-01",
+        "brand": "W컨셉"
+      }
+    ],
+    "무신사": [
+      {
+        "title": "무신사, 프로야구 유니폼 시장 진출하나…키움 새 후원사 유력",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fZTRoTnZoZEJzWDN0NnUxaTBjQWFkVHR3WFNUb095bmFTSU0yNlp0Vmx2c0xRenRzNVlEcVY4RG5zWUFuX2w0VFJGczhVVmtsZGx6VThDdFVkeVdTcHZ2c9IBeEFVX3lxTE1XcGdvNzkwVmZJTVhvd2ZXekNLSVBlYlBtQXRrcW1JZ1BWSUFiSlpKbWp6ejBKYkdpUUZxMjU3Vm1Wcms4dUtMRG5jb2o3UVZZRFlBeVQxREhDMXlUcVRwTDBtY3hBbnhScDJ2bXF0YzFKWDZZNWJQeQ?oc=5",
+        "desc": "무신사, 프로야구 유니폼 시장 진출하나…키움 새 후원사 유력&nbsp;&nbsp;뉴시스",
+        "date": "2026-12-01",
+        "brand": "무신사"
+      },
+      {
+        "title": "[Biz뷰] 오프라인까지 터졌다…무신사, 매출 2조원 정조준",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02ZnlmQVpCSXdaU25qVkRhNjZSZDMyTmVpajVhOGxMTkMzN0xLaFd0ZFExTXpTV1RkT2ZKaG9uRmFRd1duUnVFdWpTbF9VVUgzMFJYMzBEbjI?oc=5",
+        "desc": "[Biz뷰] 오프라인까지 터졌다…무신사, 매출 2조원 정조준&nbsp;&nbsp;뷰어스",
+        "date": "2026-11-30",
+        "brand": "무신사"
+      },
+      {
+        "title": "상장 카운트다운…패션 플랫폼 1위의 다음 도전 [무신사 IPO ①]",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSQ0N1UDA1NHlYcjVhTndtb0k0QzlCTHVlaGJPS241N3dhMDlKOUJjeEt6MUU1eTV3VEFseXpWNmJMSi1ETGpPYllobTZHX1VHZFAwTDZpME9nb01tQzlQVDBsZXZOeVd0bXY2NUhHWGYyQzZXdW40cjZJaEM?oc=5",
+        "desc": "상장 카운트다운…패션 플랫폼 1위의 다음 도전 [무신사 IPO ①]&nbsp;&nbsp;한국금융신문",
+        "date": "2026-11-02",
+        "brand": "무신사"
+      }
+    ]
+  }
+}
