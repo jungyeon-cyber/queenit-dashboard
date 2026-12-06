@@ -140,13 +140,6 @@
     ],
     "29CM": [
       {
-        "title": "무신사·29CM에 ‘폴로 랄프 로렌’ 뜬",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HZDBDbUxBa2hiSWw0VjZZaV9PWVdkaEwzei1pYVFEUUFKZVMwLWc1eHZfbFdBdEJ6c200TkFmQ1NKcnRMU3gzUXMwOU1mUGNHTm00c3c3M01SQ2hoRGNITFk1YTJlTS1H?oc=5",
-        "desc": "무신사·29CM에 ‘폴로 랄프 로렌’ 뜬&nbsp;&nbsp;이투데이",
-        "date": "2026-12-05",
-        "brand": "29CM"
-      },
-      {
         "title": "무신사 29CM 키즈, 거래액 210% 증가…'2030 여성' 구매 확대",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tcjRxeGFmYlptSF9sOWFneEFKZFRsMUJsbkFHOGtwLUJpcHVQc3UzVGo5ZllPLUVUcklvS3NhT201dWxSUVE0d2UzZ01QYXpqWU5CYjNFVUJkOTdmS0NBYjMwQzBXaGU4cG52Rjg4QUVjdDV3?oc=5",
         "desc": "무신사 29CM 키즈, 거래액 210% 증가…'2030 여성' 구매 확대&nbsp;&nbsp;파이낸셜포스트",
@@ -159,20 +152,27 @@
         "desc": "[단독] 무신사 ‘29CM’서 개인정보 3만건 추가 유출&nbsp;&nbsp;한겨레",
         "date": "2026-10-06",
         "brand": "29CM"
+      },
+      {
+        "title": "패션 브랜드 결제금액 1위 무신사·29CM",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtVVZac29iSThOdEhxM3Q3WU9RUkVSVEVhWXFtZGxoRWxRYlN2Y0Q1NGk0Vm94MlBvaFBfdzZaRUVXNWFsQ2c?oc=5",
+        "desc": "패션 브랜드 결제금액 1위 무신사·29CM&nbsp;&nbsp;TIN뉴스",
+        "date": "2026-11-18",
+        "brand": "29CM"
       }
     ],
     "W컨셉": [
       {
-        "title": "W컨셉, 패션부터 장난감까지…'키즈 원더랜드' 개최",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5Ty1HWVFpYnFBT3NEWTdwS1Zyclc0Y2FvWnFOX0lfTDQ0S3VraC0xdVFobkg5SU1jbGU5M19JeFR6RmRIam1UYk01Z3ZGZw?oc=5",
-        "desc": "W컨셉, 패션부터 장난감까지…'키즈 원더랜드' 개최&nbsp;&nbsp;전자신문",
+        "title": "신세계 W컨셉, 日 시부야 팝업 흥행…K패션 88개 브랜드 '오픈런'",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0Y3Ntd053V2g3WFdYZXFFVklBVVZab2hRY3dpVlFfSXMwYmJtMXlrOGhaUEJUTXRadXlqNzZja1ZXZ2k5Y1A4UlFlcWlXLWdIbXhKV1F1b1dHLXJIWUFabXVrVQ?oc=5",
+        "desc": "신세계 W컨셉, 日 시부야 팝업 흥행…K패션 88개 브랜드 '오픈런'&nbsp;&nbsp;더구루",
         "date": "2026-12-02",
         "brand": "W컨셉"
       },
       {
-        "title": "신세계 W컨셉, 日 시부야 팝업 흥행…K패션 88개 브랜드 '오픈런'",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0Y3Ntd053V2g3WFdYZXFFVklBVVZab2hRY3dpVlFfSXMwYmJtMXlrOGhaUEJUTXRadXlqNzZja1ZXZ2k5Y1A4UlFlcWlXLWdIbXhKV1F1b1dHLXJIWUFabXVrVQ?oc=5",
-        "desc": "신세계 W컨셉, 日 시부야 팝업 흥행…K패션 88개 브랜드 '오픈런'&nbsp;&nbsp;더구루",
+        "title": "W컨셉, 패션부터 장난감까지…'키즈 원더랜드' 개최",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5Ty1HWVFpYnFBT3NEWTdwS1Zyclc0Y2FvWnFOX0lfTDQ0S3VraC0xdVFobkg5SU1jbGU5M19JeFR6RmRIam1UYk01Z3ZGZw?oc=5",
+        "desc": "W컨셉, 패션부터 장난감까지…'키즈 원더랜드' 개최&nbsp;&nbsp;전자신문",
         "date": "2026-12-02",
         "brand": "W컨셉"
       },
