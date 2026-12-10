@@ -1,0 +1,189 @@
+{
+  "collected_at": "2026-12-10",
+  "appstore": [
+    {
+      "app": "포스티",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "포스티",
+      "platform": "Android",
+      "updated": "2026년 11월 6일",
+      "recent_changes": ""
+    },
+    {
+      "app": "에이블리",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "에이블리",
+      "platform": "Android",
+      "error": "404 Client Error: Not Found for url: https://play.google.com/store/apps/details?id=com.ablyclothes.app&hl=ko"
+    },
+    {
+      "app": "지그재그",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "지그재그",
+      "platform": "Android",
+      "error": "404 Client Error: Not Found for url: https://play.google.com/store/apps/details?id=com.kakaostyle.zigzag&hl=ko"
+    }
+  ],
+  "events": {
+    "posty": [
+      {
+        "title": "지금 가입 시 20% 할인쿠폰을 드려요.쿠폰받기",
+        "url": "https://posty.kr/events/cms/879fa67f-578c-4645-9b66-be2b3063c539",
+        "source": "포스티"
+      }
+    ],
+    "ably": [
+      {
+        "title": "에이블리 기획전",
+        "url": "https://m.a-bly.com/exhibitions",
+        "source": "에이블리",
+        "note": "앱 전용 — 상세 목록은 앱에서 확인"
+      }
+    ],
+    "cm29": [
+      {
+        "title": "Event",
+        "url": "https://www.29cm.co.kr/store/event",
+        "source": "29CM"
+      }
+    ],
+    "wconcept": [
+      {
+        "title": "W컨셉 기획전",
+        "url": "https://www.wconcept.co.kr/Display/eventList",
+        "source": "W컨셉",
+        "note": "앱 전용 — 상세 목록은 앱에서 확인"
+      }
+    ]
+  },
+  "news": {
+    "포스티": [
+      {
+        "title": "포스티, 상반기 결산 페스타 개막… 200개 브랜드 최대 92% 할인",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Qd0VCTklPWldBc3FxbU1ndEhJaTlMVkFwSEFPd19JelplOXRwWVNKWmtqUU9fYUEwbnladmxrUUhfNnRQaHF3cnZDV2ZtVnRJ?oc=5",
+        "desc": "포스티, 상반기 결산 페스타 개막… 200개 브랜드 최대 92% 할인&nbsp;&nbsp;패션비즈",
+        "date": "2026-06-22",
+        "brand": "포스티"
+      },
+      {
+        "title": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGS1Rscy1BdkpZekROcC1ZRXJIYnNuM1lHUno2b1lBZTlGbW5VWlFHZW0zeWVQMWNqR1U1aWJfeW0wTlhvellUZjRHLVlCYXg1eERXZVltQW1NNUQxbG0ydGhiWUM5bjFYZnY0?oc=5",
+        "desc": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입&nbsp;&nbsp;맥스무비",
+        "date": "2026-11-04",
+        "brand": "포스티"
+      },
+      {
+        "title": "포스티, 겨울 아우터 기획전…수요 대응",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtcnZmeDZiVXpScXB6Uy1SYklsb29FbzQ3N2xDR0hMMFFEZGM4aUtHcjdQYkQ3RzR1bWt2Z0JWdTFuM1ZTVkNFcFVpUGdvTmVtVENKSURyaVRKR0hOYUUwRDBRWDhTTm9l?oc=5",
+        "desc": "포스티, 겨울 아우터 기획전…수요 대응&nbsp;&nbsp;한국섬유신문",
+        "date": "2026-11-04",
+        "brand": "포스티"
+      }
+    ],
+    "에이블리": [
+      {
+        "title": "[패션브리핑] 에이블리, '에이블리 홀리데이' 진행 외",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HZ01GdHk1U2NWWms3REVEQ2FKWV9oREhfTFdLaWV4c1VGNW9odmNjX0V5U0VwUzduVFhIbUlUZW5HSHpiUGI4VXlQalZrTnVBRHM0cUdyVUtCOFZtNkkydlJ1NndrVlpsSEE?oc=5",
+        "desc": "[패션브리핑] 에이블리, '에이블리 홀리데이' 진행 외&nbsp;&nbsp;서울파이낸스",
+        "date": "2026-12-07",
+        "brand": "에이블리"
+      },
+      {
+        "title": "에이블리, 15일까지 연말 쇼핑 행사 ‘에이블리 홀리데이’ 진행",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94VU9pMUFHWjc2WjVHZnM2WWtvZlpLWWhRel9HZGdWY3pfU2pXeDZiaE5uVHR5N2VWZmd3NFh6ZE4tT1BOX0NiY29YcDVGWkUwcTdGVXpzY0w5WXpaUEdTV0VWWTgzbEZNd0hXUVl5TmR6QQ?oc=5",
+        "desc": "에이블리, 15일까지 연말 쇼핑 행사 ‘에이블리 홀리데이’ 진행&nbsp;&nbsp;스페셜타임스",
+        "date": "2026-12-07",
+        "brand": "에이블리"
+      },
+      {
+        "title": "에이블리, 15일까지 연말 프로모션…패션·뷰티·라이프 상품 할인",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yaEpwUENZZEZFcVdpN1R3ZTlucWx1QjAxRHUtbGJfRHBfQ0JhdlJZS3B5c29yN1AzZS16d0tmTzNjOWlHZkJpOGxNdzZuVERUM3pFRWdZOXViYXBsTU1WcjhDTWk3c3Z3cjBZeldRNmtnYUnSAXdBVV95cUxNRkE1dlYyTExhLUR5QW94bnF2bEZ3OGpUcHJrbXN5NTROUHY2NzV3Y2dBaXNnM2NySktzbC1ZdTRyR3N1UFpiTmJlaWNGREhlYjhSQUt5THRIT2MxdWNXVDkwa0FCam4xSUluU2dXWUhSVlE1U3JGaw?oc=5",
+        "desc": "에이블리, 15일까지 연말 프로모션…패션·뷰티·라이프 상품 할인&nbsp;&nbsp;핀포인트뉴스",
+        "date": "2026-12-07",
+        "brand": "에이블리"
+      }
+    ],
+    "지그재그": [
+      {
+        "title": "지그재그, 크리스마스 상품 거래액 최대 10배 증가",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JbjZVeEsxMWFmNl9vZHdJVFZ0NzJ2blN1RXh2QllJMTRfM1B3Q1pLaE0wa0JjZTB3YjE3SmZQcXVaQTIxY2FPdXhVYldOSHEyLXI4TEdVTFIzUmRBV3JfSVBrR3U?oc=5",
+        "desc": "지그재그, 크리스마스 상품 거래액 최대 10배 증가&nbsp;&nbsp;서울경제TV",
+        "date": "2026-12-08",
+        "brand": "지그재그"
+      },
+      {
+        "title": "[오늘 뭐했니?] 카카오모빌리티·카카오스타일·카카오게임즈",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tTy00Z19WVDdqWjBlUFdMVGU3ZHJQTnNvTmNyd3JvVEV6S3lleG11Y0kzd1JGRGRDRHBWNGNYbW9YZVc5SzlFTjZnTjdPaUl2ckVvYV90Qk9oM3UwZWF6TzI2OTVCMEZSLUNvZEZXUGwyODhnTFE?oc=5",
+        "desc": "[오늘 뭐했니?] 카카오모빌리티·카카오스타일·카카오게임즈&nbsp;&nbsp;파이낸셜리뷰",
+        "date": "2026-12-08",
+        "brand": "지그재그"
+      },
+      {
+        "title": "지그재그서 크리스마스 트리 거래액 10배↑…'작고 편하게' 집 꾸민다",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55SmgtUGxzcDI2QmhETlhnLTRwaXBYczB2UlJ4SU1BNnBxdG95cms0cnBKakYzb2o1SXJHT2tHamluVUE1NFUtQnJ5TzJndlQ4Z1Q5ZUp2SXRkU25TWlFoOWxIeHVYSGhUR2l0LTNWUEMxT0JpNnNQbNIBeEFVX3lxTE55SmgtUGxzcDI2QmhETlhnLTRwaXBYczB2UlJ4SU1BNnBxdG95cms0cnBKakYzb2o1SXJHT2tHamluVUE1NFUtQnJ5TzJndlQ4Z1Q5ZUp2SXRkU25TWlFoOWxIeHVYSGhUR2l0LTNWUEMxT0JpNnNQbA?oc=5",
+        "desc": "지그재그서 크리스마스 트리 거래액 10배↑…'작고 편하게' 집 꾸민다&nbsp;&nbsp;뉴시스",
+        "date": "2026-12-08",
+        "brand": "지그재그"
+      }
+    ],
+    "29CM": [
+      {
+        "title": "무신사·29CM, 메타 AI '뮤즈'에 2만여개 브랜드 연동",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlYTNYOVh6Zi16SDNiSm92Um1XOWtKeVRteU9Xd0cxbjJaa3FzaVJ6Y2czbmxhVk1JTjFoNXpmMGMzb1FraEx3S1pKSmRrSEdUTGd3UktVT3ZSZw?oc=5",
+        "desc": "무신사·29CM, 메타 AI '뮤즈'에 2만여개 브랜드 연동&nbsp;&nbsp;파이낸셜뉴스",
+        "date": "2026-12-10",
+        "brand": "29CM"
+      },
+      {
+        "title": "무신사·29CM, AI 뮤즈로 2만여개 브랜드 '상품 대화'로 검색한다",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WYU9UbnpzRV9jbmxLeUEzTk9oU0VVUG1yX1hQa2dPWFRMVXlxbVNpaURLclZRN3Q1YnBiRmZMMHpNLVNUSloxSWV1NktRZGZyREFWbEFEajg0WVV1?oc=5",
+        "desc": "무신사·29CM, AI 뮤즈로 2만여개 브랜드 '상품 대화'로 검색한다&nbsp;&nbsp;뉴스핌",
+        "date": "2026-12-10",
+        "brand": "29CM"
+      },
+      {
+        "title": "무신사·29CM, 메타 AI ‘뮤즈’ 연동…대화로 패션 상품 찾는다",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fNTIwcGlob3FTU2lKWXVhdkxmcEZHTXBJLVF3RlVKR1VUOXFyeXJOZWhVa3hrUERWbm1TcVhkQVZqUzZfUU9nYkpzZFhPeUEzeEHSAVNBVV95cUxNNHJWYVRsdENpbXE3RkRPdlY4RGlPS2RYMy0xVWdPXzk0UGZ3dTJGeFk0U2oydFV6clo4ajgwU0JYdDVLaFNnSEtNLUxGdkdPUDE3NA?oc=5",
+        "desc": "무신사·29CM, 메타 AI ‘뮤즈’ 연동…대화로 패션 상품 찾는다&nbsp;&nbsp;서울경제",
+        "date": "2026-12-10",
+        "brand": "29CM"
+      }
+    ],
+    "W컨셉": [],
+    "무신사": [
+      {
+        "title": "패션 플랫폼 넘어 글로벌 유통 거점으로… 무신사, 성장 무대 넓힌다",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9reEgteTZVSVpXOWd4a1diSVFOdFRqdUxnVWZ5b0ItaU5nMWdGMkN5NmJxeGl0c1lKSEVLUkdwNXNhSlVDbDFkVlVFNVFmTW1yd0RORDd1Q1JmcFhhUFN6SjJwLVNpajg3THc?oc=5",
+        "desc": "패션 플랫폼 넘어 글로벌 유통 거점으로… 무신사, 성장 무대 넓힌다&nbsp;&nbsp;천지일보",
+        "date": "2026-12-08",
+        "brand": "무신사"
+      },
+      {
+        "title": "무신사, 메타 '뮤즈' 연동 추진...AI와 대화하며 패션 상품 찾는다",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIWU90SVJKdmMwd2MwU3ByYTdOX1ZjSlFpRDlqMldYX2hCMnZSNlNDeWRXN1ZWUjBTdmdhNm9YRjVKVmtHcEs3NlBtLVRnOVM3UDdRZVBLNm45VTdFb1ZwUHFzRUpjeFd3Wnp6Z1VXVTlJUlpa?oc=5",
+        "desc": "무신사, 메타 '뮤즈' 연동 추진...AI와 대화하며 패션 상품 찾는다&nbsp;&nbsp;파이낸셜포스트",
+        "date": "2026-12-10",
+        "brand": "무신사"
+      },
+      {
+        "title": "[핀포인트 줌인] 86억원 적자에서 1405억원 흑자로…조만호가 만든 무신사의 성장 공식",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yMjllQ2JZM0NPV2RwT0I4eW1SZDYwWWVqaVJSQkgzenh0QUdUN0diMTgtdGw0d0s2WjI2VzhDalUyaVhwTWZnQlNEcG5qemhtbjdNR3dMZmc2djF0TTBBdVpZZUZxS3YxMnZ2Qlk3Nm9LMWI4djBN0gF3QVVfeXFMT3IyOWVDYlkzQ09XZHBPQjh5bVJkNjBZZWppUlJCSDN6eHRBR1Q3R2IxOC10bDR3SzZaMjZXOENqVTJpWHBNZmdCU0Rwbmp6aG1uN01Hd0xmZzZ2MXRNMEF1WlllRnFLdjEydnZCWTc2b0sxYjh2ME0?oc=5",
+        "desc": "[핀포인트 줌인] 86억원 적자에서 1405억원 흑자로…조만호가 만든 무신사의 성장 공식&nbsp;&nbsp;핀포인트뉴스",
+        "date": "2026-12-08",
+        "brand": "무신사"
+      }
+    ]
+  }
+}
