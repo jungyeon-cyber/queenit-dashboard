@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-10",
+  "collected_at": "2026-12-12",
   "appstore": [
     {
       "app": "포스티",
@@ -39,9 +39,10 @@
   "events": {
     "posty": [
       {
-        "title": "지금 가입 시 20% 할인쿠폰을 드려요.쿠폰받기",
-        "url": "https://posty.kr/events/cms/879fa67f-578c-4645-9b66-be2b3063c539",
-        "source": "포스티"
+        "title": "포스티 기획전",
+        "url": "https://posty.kr/events",
+        "source": "포스티",
+        "note": "앱 전용 — 상세 목록은 앱에서 확인"
       }
     ],
     "ably": [
@@ -72,9 +73,16 @@
     "포스티": [
       {
         "title": "'포스티' 인기상품",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VeWY3cE93bTU2T3hJX2lMcUFhWUhCTlRwQjVSTHk4QkpGOEV4UjZmY250RG1HQmxfUkg2X2xFTmE0OGo0VkpQLWFtNlVfSEpEd3M4VGVOZThIblVpbGo3d1R5ekFRQWRoUUpaOVczRGhNcWc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NTGIzeGFZZTBCdVBmc2JJdmtlV3JkN3pPZ2dkU21MajE3U1NPWU9TWUFHXzVBY255Z1ZIRmZvT3d2MUZTT3lWaTZHOF9hMjd6MFlDcGFzWmtYeHNfSmxNODlCbHZzT00?oc=5",
         "desc": "'포스티' 인기상품&nbsp;&nbsp;어패럴뉴스",
-        "date": "2026-11-16",
+        "date": "2026-11-15",
+        "brand": "포스티"
+      },
+      {
+        "title": "갑자기 추워졌다… 포스티, 중장년 겨울 아우터 최대 95% 할인",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DN3VrYllUMzBudFB2TjVjSjJtdEY5YWhFTWV6U2lweGI0QjNTOE9scDhMZGN4SUhOWGJ6enFNR29pbmx4bGxUQjhxZXY4RXRo?oc=5",
+        "desc": "갑자기 추워졌다… 포스티, 중장년 겨울 아우터 최대 95% 할인&nbsp;&nbsp;패션비즈",
+        "date": "2026-11-03",
         "brand": "포스티"
       },
       {
@@ -83,35 +91,28 @@
         "desc": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입&nbsp;&nbsp;맥스무비",
         "date": "2026-11-04",
         "brand": "포스티"
-      },
-      {
-        "title": "포스티, 상반기 결산 페스타 개막… 200개 브랜드 최대 92% 할인",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Qd0VCTklPWldBc3FxbU1ndEhJaTlMVkFwSEFPd19JelplOXRwWVNKWmtqUU9fYUEwbnladmxrUUhfNnRQaHF3cnZDV2ZtVnRJ?oc=5",
-        "desc": "포스티, 상반기 결산 페스타 개막… 200개 브랜드 최대 92% 할인&nbsp;&nbsp;패션비즈",
-        "date": "2026-06-22",
-        "brand": "포스티"
       }
     ],
     "에이블리": [
-      {
-        "title": "[패션브리핑] 에이블리, '에이블리 홀리데이' 진행 외",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HZ01GdHk1U2NWWms3REVEQ2FKWV9oREhfTFdLaWV4c1VGNW9odmNjX0V5U0VwUzduVFhIbUlUZW5HSHpiUGI4VXlQalZrTnVBRHM0cUdyVUtCOFZtNkkydlJ1NndrVlpsSEE?oc=5",
-        "desc": "[패션브리핑] 에이블리, '에이블리 홀리데이' 진행 외&nbsp;&nbsp;서울파이낸스",
-        "date": "2026-12-07",
-        "brand": "에이블리"
-      },
-      {
-        "title": "에이블리, 15일까지 연말 쇼핑 행사 ‘에이블리 홀리데이’ 진행",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94VU9pMUFHWjc2WjVHZnM2WWtvZlpLWWhRel9HZGdWY3pfU2pXeDZiaE5uVHR5N2VWZmd3NFh6ZE4tT1BOX0NiY29YcDVGWkUwcTdGVXpzY0w5WXpaUEdTV0VWWTgzbEZNd0hXUVl5TmR6QQ?oc=5",
-        "desc": "에이블리, 15일까지 연말 쇼핑 행사 ‘에이블리 홀리데이’ 진행&nbsp;&nbsp;스페셜타임스",
-        "date": "2026-12-07",
-        "brand": "에이블리"
-      },
       {
         "title": "에이블리, 15일까지 연말 프로모션…패션·뷰티·라이프 상품 할인",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yaEpwUENZZEZFcVdpN1R3ZTlucWx1QjAxRHUtbGJfRHBfQ0JhdlJZS3B5c29yN1AzZS16d0tmTzNjOWlHZkJpOGxNdzZuVERUM3pFRWdZOXViYXBsTU1WcjhDTWk3c3Z3cjBZeldRNmtnYUnSAXdBVV95cUxNRkE1dlYyTExhLUR5QW94bnF2bEZ3OGpUcHJrbXN5NTROUHY2NzV3Y2dBaXNnM2NySktzbC1ZdTRyR3N1UFpiTmJlaWNGREhlYjhSQUt5THRIT2MxdWNXVDkwa0FCam4xSUluU2dXWUhSVlE1U3JGaw?oc=5",
         "desc": "에이블리, 15일까지 연말 프로모션…패션·뷰티·라이프 상품 할인&nbsp;&nbsp;핀포인트뉴스",
         "date": "2026-12-07",
+        "brand": "에이블리"
+      },
+      {
+        "title": "에이블리, 최대 90% 할인 ‘에이블리 홀리데이’ 진행",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rNFItcWt3TS1ycUU1NFBIdHdxMmU2T0cyWU9yZHRKZng1cDhfQUJOdnZSRWpZTjVUVGFicEtSMTlYQUFrMk1WQnZVLXlCNDVsM1gwUW1QeDQ0RTVfWU5Xd2xfSFpGdw?oc=5",
+        "desc": "에이블리, 최대 90% 할인 ‘에이블리 홀리데이’ 진행&nbsp;&nbsp;싱글리스트",
+        "date": "2026-12-05",
+        "brand": "에이블리"
+      },
+      {
+        "title": "[단독] ‘1000만 패션 플랫폼’ 에이블리, 키즈 시장에 출사표…뷰티·푸드까지 판 넓힌다",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FZUVWUE5udmVCNjhMclpmRGFqNzFqUXBtaHlBbjQ2b2o5NHJuYXp5ejVzb2VYQXlRNFota2M0WEo2d0Q3MVQwYUlfN0xRX3dWNDRNTw?oc=5",
+        "desc": "[단독] ‘1000만 패션 플랫폼’ 에이블리, 키즈 시장에 출사표…뷰티·푸드까지 판 넓힌다&nbsp;&nbsp;이투데이",
+        "date": "2026-11-19",
         "brand": "에이블리"
       }
     ],
@@ -140,13 +141,6 @@
     ],
     "29CM": [
       {
-        "title": "무신사·29CM, 메타 AI '뮤즈'에 2만여개 브랜드 연동",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlYTNYOVh6Zi16SDNiSm92Um1XOWtKeVRteU9Xd0cxbjJaa3FzaVJ6Y2czbmxhVk1JTjFoNXpmMGMzb1FraEx3S1pKSmRrSEdUTGd3UktVT3ZSZw?oc=5",
-        "desc": "무신사·29CM, 메타 AI '뮤즈'에 2만여개 브랜드 연동&nbsp;&nbsp;파이낸셜뉴스",
-        "date": "2026-12-10",
-        "brand": "29CM"
-      },
-      {
         "title": "무신사·29CM, AI 뮤즈로 2만여개 브랜드 '상품 대화'로 검색한다",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WYU9UbnpzRV9jbmxLeUEzTk9oU0VVUG1yX1hQa2dPWFRMVXlxbVNpaURLclZRN3Q1YnBiRmZMMHpNLVNUSloxSWV1NktRZGZyREFWbEFEajg0WVV1?oc=5",
         "desc": "무신사·29CM, AI 뮤즈로 2만여개 브랜드 '상품 대화'로 검색한다&nbsp;&nbsp;뉴스핌",
@@ -157,6 +151,13 @@
         "title": "무신사·29CM, 메타 AI ‘뮤즈’ 연동…대화로 패션 상품 찾는다",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fNTIwcGlob3FTU2lKWXVhdkxmcEZHTXBJLVF3RlVKR1VUOXFyeXJOZWhVa3hrUERWbm1TcVhkQVZqUzZfUU9nYkpzZFhPeUEzeEHSAVNBVV95cUxNNHJWYVRsdENpbXE3RkRPdlY4RGlPS2RYMy0xVWdPXzk0UGZ3dTJGeFk0U2oydFV6clo4ajgwU0JYdDVLaFNnSEtNLUxGdkdPUDE3NA?oc=5",
         "desc": "무신사·29CM, 메타 AI ‘뮤즈’ 연동…대화로 패션 상품 찾는다&nbsp;&nbsp;서울경제",
+        "date": "2026-12-10",
+        "brand": "29CM"
+      },
+      {
+        "title": "무신사·29CM, 메타 AI '뮤즈'에 2만여개 브랜드 연동",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlYTNYOVh6Zi16SDNiSm92Um1XOWtKeVRteU9Xd0cxbjJaa3FzaVJ6Y2czbmxhVk1JTjFoNXpmMGMzb1FraEx3S1pKSmRrSEdUTGd3UktVT3ZSZw?oc=5",
+        "desc": "무신사·29CM, 메타 AI '뮤즈'에 2만여개 브랜드 연동&nbsp;&nbsp;파이낸셜뉴스",
         "date": "2026-12-10",
         "brand": "29CM"
       }
@@ -177,14 +178,21 @@
         "brand": "W컨셉"
       },
       {
-        "title": "시부야 팝업 11일, W컨셉 일본 거래액 15배 뛰었다",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rdkZ5Z1o5VkNCSjJoM1JWSVYtRkl3ZHRSSjMySTE3V0dIdGlCSnFueTg0NXFfTW0wWVBXUjI2ZDlVNTFMeEo0T2tOdmhfczVIQjJMa1RjVzJKVkY0LWlfandYZXFLNmxkcHc?oc=5",
-        "desc": "시부야 팝업 11일, W컨셉 일본 거래액 15배 뛰었다&nbsp;&nbsp;월요신문",
+        "title": "시부야 사로잡은 W컨셉···日 소비자들 지갑 활짝",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzYlZIT3MyNWZITGpEaWlGY3pvQ0JlXzlQU19pRHV3WlJmNHY0anhSWmpzSlRqWDdDYVpPZWlNalQzckx1SV9Sb0RfRVpreGJTZHdpbG1uVHNrOHEzMkZmUFA3d2gtYjczNUVzcWRjelTSAXRBVV95cUxQWU1sQjFzZmgtM1FMWS1DUHdQdmVkT3FwY1czMW96MDFjSnRWNzdOcFk0bTFWWEhmaGg1aTRZNXFPdWRhUi1UVE9jNGhLamhRTUUzay00MDhhYy1mT2Z4VVFYOEJHZk1ZM29lZjdkenl6REdjWg?oc=5",
+        "desc": "시부야 사로잡은 W컨셉···日 소비자들 지갑 활짝&nbsp;&nbsp;이뉴스투데이",
         "date": "2026-12-08",
         "brand": "W컨셉"
       }
     ],
     "무신사": [
+      {
+        "title": "[심층분석] 무신사, 빅뱅·아기공룡 둘리 협업…K팝 팬덤과 토종 캐릭터 IP 결합한 글로벌 패션 콘텐츠 전략",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUQTg3MGNFYnI4UVgwUkI2bktWS2hvSXlyMnRzN0VaS21Ld2lTMG9ETmw3X0lkV3h4cHkwdjBnV29yYTFnX291MVltdGtad05tTFkyemdUd1ZnMENMcE1qSFB3cXNSTlcyWHc?oc=5",
+        "desc": "[심층분석] 무신사, 빅뱅·아기공룡 둘리 협업…K팝 팬덤과 토종 캐릭터 IP 결합한 글로벌 패션 콘텐츠 전략&nbsp;&nbsp;뉴스밸류",
+        "date": "2026-12-11",
+        "brand": "무신사"
+      },
       {
         "title": "패션 플랫폼 넘어 글로벌 유통 거점으로… 무신사, 성장 무대 넓힌다",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9reEgteTZVSVpXOWd4a1diSVFOdFRqdUxnVWZ5b0ItaU5nMWdGMkN5NmJxeGl0c1lKSEVLUkdwNXNhSlVDbDFkVlVFNVFmTW1yd0RORDd1Q1JmcFhhUFN6SjJwLVNpajg3THc?oc=5",
@@ -193,17 +201,10 @@
         "brand": "무신사"
       },
       {
-        "title": "무신사, 메타 '뮤즈' 연동 추진...AI와 대화하며 패션 상품 찾는다",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIWU90SVJKdmMwd2MwU3ByYTdOX1ZjSlFpRDlqMldYX2hCMnZSNlNDeWRXN1ZWUjBTdmdhNm9YRjVKVmtHcEs3NlBtLVRnOVM3UDdRZVBLNm45VTdFb1ZwUHFzRUpjeFd3Wnp6Z1VXVTlJUlpa?oc=5",
-        "desc": "무신사, 메타 '뮤즈' 연동 추진...AI와 대화하며 패션 상품 찾는다&nbsp;&nbsp;파이낸셜포스트",
-        "date": "2026-12-10",
-        "brand": "무신사"
-      },
-      {
-        "title": "[핀포인트 줌인] 86억원 적자에서 1405억원 흑자로…조만호가 만든 무신사의 성장 공식",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yMjllQ2JZM0NPV2RwT0I4eW1SZDYwWWVqaVJSQkgzenh0QUdUN0diMTgtdGw0d0s2WjI2VzhDalUyaVhwTWZnQlNEcG5qemhtbjdNR3dMZmc2djF0TTBBdVpZZUZxS3YxMnZ2Qlk3Nm9LMWI4djBN0gF3QVVfeXFMT3IyOWVDYlkzQ09XZHBPQjh5bVJkNjBZZWppUlJCSDN6eHRBR1Q3R2IxOC10bDR3SzZaMjZXOENqVTJpWHBNZmdCU0Rwbmp6aG1uN01Hd0xmZzZ2MXRNMEF1WlllRnFLdjEydnZCWTc2b0sxYjh2ME0?oc=5",
-        "desc": "[핀포인트 줌인] 86억원 적자에서 1405억원 흑자로…조만호가 만든 무신사의 성장 공식&nbsp;&nbsp;핀포인트뉴스",
-        "date": "2026-12-08",
+        "title": "'옷 사던 고객이 화장품도 산다'…무신사 뷰티 성수, 한 달 만에 18억 '흥행'",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53MmlXc29nVzhvdE9xc2FRT3dxT3RIVVBZRzU4Y3hybFp6UTgycFhUMnItVzlwdXAwdlRuVEdrLTYzX0xCNHZ4dERPUnBUX1R5SV92N3V1aHFsZXVUcTlPcmNUaEQtd9IBakFVX3lxTE44b0hPTHJucVpfZFJ2WjFkcUJxaTV5Rk9XLU5JRTQxNFUzSURIMlNuRWtNSzFaQm9vY1ZWWnJ0dFdMWXRqUS14Tm5Md2NVT1o0ZXoycFhOY1NxSFBLVmpxcV9DZGktM0F3UFE?oc=5",
+        "desc": "'옷 사던 고객이 화장품도 산다'…무신사 뷰티 성수, 한 달 만에 18억 '흥행'&nbsp;&nbsp;테크M",
+        "date": "2026-12-11",
         "brand": "무신사"
       }
     ]
