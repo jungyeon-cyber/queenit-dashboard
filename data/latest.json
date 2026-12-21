@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-20",
+  "collected_at": "2026-12-21",
   "appstore": [
     {
       "app": "포스티",
@@ -70,11 +70,143 @@
     ]
   },
   "news": {
-    "포스티": [],
-    "에이블리": [],
-    "지그재그": [],
-    "29CM": [],
-    "W컨셉": [],
-    "무신사": []
+    "포스티": [
+      {
+        "title": "갑자기 추워졌다… 포스티, 중장년 겨울 아우터 최대 95% 할인",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DN3VrYllUMzBudFB2TjVjSjJtdEY5YWhFTWV6U2lweGI0QjNTOE9scDhMZGN4SUhOWGJ6enFNR29pbmx4bGxUQjhxZXY4RXRo?oc=5",
+        "desc": "갑자기 추워졌다… 포스티, 중장년 겨울 아우터 최대 95% 할인&nbsp;&nbsp;패션비즈",
+        "date": "2026-11-03",
+        "brand": "포스티"
+      },
+      {
+        "title": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGS1Rscy1BdkpZekROcC1ZRXJIYnNuM1lHUno2b1lBZTlGbW5VWlFHZW0zeWVQMWNqR1U1aWJfeW0wTlhvellUZjRHLVlCYXg1eERXZVltQW1NNUQxbG0ydGhiWUM5bjFYZnY0?oc=5",
+        "desc": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입&nbsp;&nbsp;맥스무비",
+        "date": "2026-11-04",
+        "brand": "포스티"
+      },
+      {
+        "title": "'포스티' 인기상품",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NTGIzeGFZZTBCdVBmc2JJdmtlV3JkN3pPZ2dkU21MajE3U1NPWU9TWUFHXzVBY255Z1ZIRmZvT3d2MUZTT3lWaTZHOF9hMjd6MFlDcGFzWmtYeHNfSmxNODlCbHZzT00?oc=5",
+        "desc": "'포스티' 인기상품&nbsp;&nbsp;어패럴뉴스",
+        "date": "2026-11-16",
+        "brand": "포스티"
+      }
+    ],
+    "에이블리": [
+      {
+        "title": "에이블리 4910, 연말연시 맞아 ‘홀리데이 세일’ 진행…최대 80% 할인",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xaUN4UnJyUWRoMnRHS1FyTnJYa1hDdHg1WmxHcWxETmxWZFlBZzdqdXZBd1g0TG5PSGZPcV95Nl9kZ210SDNmQk9LLU8yUWtqNkpmQVR0cG5iOFBhSGxOWFMwMXEzQ1JhYVHSAW5BVV95cUxQRGxDWENleWF6ZGFIV0U3MkJ3SndxT2wtRl8waFBrWVNuRFFDMG02NldIdlpqaGV5cWxEZGhkWE9uY21OSXU5R3BCOWZXaV9INElYR1BGazFjVVBfSXpBYjBDdGpNY2p3RG9tRmQ4QQ?oc=5",
+        "desc": "에이블리 4910, 연말연시 맞아 ‘홀리데이 세일’ 진행…최대 80% 할인&nbsp;&nbsp;파이낸셜투데이",
+        "date": "2026-12-21",
+        "brand": "에이블리"
+      },
+      {
+        "title": "듀이트리, 에이블리·무신사 ‘2026 뷰티 어워즈’ 석권",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nOEVIcUxHLWItNXd3eFpHZExucDhteTdXSnl5VWlmRVp4TjZXVUQ0ZVE2c0k5dUlXVEZkZFR0Zi1aaVl4VWdGdFpvX01LYnl5RFRRTDBYejkxdHJPb0hmNV9QQzJZUQ?oc=5",
+        "desc": "듀이트리, 에이블리·무신사 ‘2026 뷰티 어워즈’ 석권&nbsp;&nbsp;싱글리스트",
+        "date": "2026-12-20",
+        "brand": "에이블리"
+      },
+      {
+        "title": "에이블리 4910 '홀리데이 세일'…70여개 쇼핑몰·브랜드 참여",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HLUJKYXpCeEZ3QlNYZnhlU3hxTTV2NTlfSXVlSlBqWFU0MG1TSGV6VnF4Y2Q3TFNlTzhISGI1RUdCY2lhWnJVSEFuLXQyd1VLR0lQbF90ZFM?oc=5",
+        "desc": "에이블리 4910 '홀리데이 세일'…70여개 쇼핑몰·브랜드 참여&nbsp;&nbsp;뉴스1",
+        "date": "2026-12-21",
+        "brand": "에이블리"
+      }
+    ],
+    "지그재그": [
+      {
+        "title": "카카오스타일 지그재그, ‘퀵배송’ 거래액 역대 최대치 경신",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtRGJSS2VQNExhWDhacVY5UlpENVhpMGZETzlUY2poZi1PalZQeE5NQXZ3UG1WM29EX3ctLUUtZEpQOUJHV2VGUnRBX1lwNFdGeFl5YXBucXFFZUI5LXIyZzZvVWRYQm5DLXA2ak9DVdIBc0FVX3lxTE1oTjFCOGZsNjdObE9ydEFJUUJZTDRfVVlPYXlRTzhSTmxiNkJ4YjM5a2R4R1c1WlZJMi03S1Bhdm9PakNJeTFkaXZVbjFwY0Exc0pKMkpabVpDcVh0Y2R4WWRldXYtNmI5c2RQUkM2clNLVjQ?oc=5",
+        "desc": "카카오스타일 지그재그, ‘퀵배송’ 거래액 역대 최대치 경신&nbsp;&nbsp;데일리한국",
+        "date": "2026-12-17",
+        "brand": "지그재그"
+      },
+      {
+        "title": "“오늘 입을 옷 오늘 받는다”…지그재그, 퀵배송 거래액 역대 최대",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFdTTmloSVhJdXpGSGZsTDNiT3V6NzN5NDdSYWhlLTVPNExzMGh0Q2hEUXNkOGxZNG9oek1hSFFGNjI4aF93Qlg0UFljdlpmR1I0UmxicVBHeWctVHdiR3BmamI3UWl4SFJsQTFqUzVvbWlSWXlGVEdUNUttUkxNdw?oc=5",
+        "desc": "“오늘 입을 옷 오늘 받는다”…지그재그, 퀵배송 거래액 역대 최대&nbsp;&nbsp;이데일리",
+        "date": "2026-12-17",
+        "brand": "지그재그"
+      },
+      {
+        "title": "카카오스타일이 운영하는 '지그재그'는 오는 23일까지 인기 이너웨어·파자마 브랜드 최대 86% 할인 '이너웨어 위크'를 진행한다고 11일 밝혔다.",
+        "url": "https://news.google.com/rss/articles/CBMi-glBVV95cUxPcUpGM29nN3dBeGZ2aU9FLWFURmxzanlWZW9vNUtnYUtuTlFZd0xYOHg1SldrbXF1NjMwTW1kTFlyX3U4VU5kbjdXeF9XUDZiVWFWY2tQN3haSlFtLXBmb0F3dzJjbm95Y3JhTHpmWGVmMzZqSEdHLWpyQlF0ZmJzMmV2azBaUnpwU0xSaE84ZmZXR1pTaTlFU0F5OWtTZ1hrV29iZjZiTzZQYnVlcF81OXl4Zng4VG1XdUhQRzJwUzdFNER3YVJvYWVHR3gwMUtxYTk3RldyMFFoOFZxVHhVdER6dkdYRWVYdFQybWx0NndUUmdmTUZMVUttcVVwbmtNWm5DbUloOEw0RkszSG1ZNnJucEc0QkVEVWpEQXRTN0JOT0owdjBTcmxSSE81TXJyRmdISUp6dVFUblhmN2FrQjZucHZyQWRtYmg2RnJqbUZCOFRXTWJaXzJDdE1UaU0tX3VDc3VCMFZtNEpwVlpySGRSLXIwU0cyWmM1bFdSdW1fdmlIOWw1aE1KQ1UwRlQyVnF2N2lmUlpLTDhRSGczWjRlSUZMUkUxeTJmazVtOU1iSEtlYnh2ZnVGaloxbXprcWlZTk40bVcxNnB0ekRLYU9GSkZtX1c1U2x4cmQ3Rl8zSnhvelBsclhBT3Bxbmo5Y3JtT3hhY3RXeDg4OF9zSTFpdWZYUEI1S0hnTWVlN043TjZmWEd1Y1FxUEw4bG9lQVgzWHlDN1lXTjV4U0FWaW9UVDZ6a2RFMDFNNWtDUXFKSzJhSjFoN0MwcFVaTDQ2cW5JTFNNdHNrVWM1NER5MWJpTFhEd19kaldtNXIzUEp1X0NaMTlVMDNpWEVqVHU0VVRCQWhOekJrSk0yRnJrNklYZmVHU2JDZU1DY0p3NWxlMGRKOXdvTXpEOWtfQkw2QTYtdjV3QThxWEs3TlYySXlLdndOVHhNTEpmMjl2czJVVVF0TFpmb1FmMzEyVzVqSkN6NjBBbU1HMlZhWEtERHJjYjRiSkpmVGVtQzRTWktWWDJRaXE3TjhFNk5fbV9MNG1kVk43b2JUMU0wVUJoWXo0bUdwXzNHVWw3ZEduYVRweGFGb0htTzBDNVQtTXBNQ1lEZXVoTDk3ajBHWmdkR0xzQXhTUmZtV3duSWt1QjhjS29zdXJOS1BYVl93R1NUSEpXQmxtZWcxZmxfalBVRGplQS1XaTBjQVBFNk1ueDVsYUpXTU1CdG16bWkzNnl2bUM1bGg0b2FueVJCdTh5eEtBelk0VnNBTlplZVN0T05tVzVFczJxZ090QllIb0Q4eEF1N01fcHBPUC01ZjhSRHNrcnFvd1VxQjlKUVpJQVRkLWZscGtEZ3Y3Q3c0V1EtVFpUTF9nbnpONjNsV1dBN3NZWFR3M2ZTbl92RVVkWUdTcTF4YUlpaXFtWFRscnlSX3E2ZlBXSkhmSlBTeDhTZ3puNHBTMTFvaC1iMVdNMUpfaUYxb0JmeDJzTmoxWDVEMF9pOGU1SkNic1NkVFNTV1dXcER0ZnlZYTlqSlNmdU0zOGRhZHdJaGc2cHRBSjhFZmI1cERkMXdWaUR5Q1NpVWhsQzd6cU1CaGJ5cndyQlNXWGkxYzZBME1uQUUxdkd6WmZCeVZRSEVQNWpiejdQMngtd3VJREd1cHh1TjlNQUZ3YzVGSWRaMUJTRkc0dFh1dk96SGNBcmZBdw?oc=5",
+        "desc": "카카오스타일이 운영하는 '지그재그'는 오는 23일까지 인기 이너웨어·파자마 브랜드 최대 86% 할인 '이너웨어 위크'를 진행한다고 11일 밝혔다.&nbsp;&nbsp;전자신문",
+        "date": "2026-12-20",
+        "brand": "지그재그"
+      }
+    ],
+    "29CM": [
+      {
+        "title": "\"브랜드와 상생\"…무신사, 입점사에 마케팅 노하우 전수",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjc3FSWFpVV21yeXk3MmlCMGtqVXliclhtakNVVVlWZFJuZTRvY2sxUHNmdGp3b1E4UVZiTnFiSzZiY2cyb3I0azNpejN2eUd2VTdUaV95TVR4UdIBVEFVX3lxTE1oMjlESF9nZkNCOWh2M295YWFILTB3T0FKNmdEQVdqUzNxZGg0UWVraERIcFdoQmJYYVZwaTlMQjA0MzA4WnNrRXJvYjFGMW82UzBfaw?oc=5",
+        "desc": "\"브랜드와 상생\"…무신사, 입점사에 마케팅 노하우 전수&nbsp;&nbsp;더팩트",
+        "date": "2026-12-18",
+        "brand": "29CM"
+      },
+      {
+        "title": "[기업 DNA 대해부] 무신사 ② '10조 IPO' 문턱서 멈춘 시계···'라펠·직매입·보안' 세 겹의 숙제",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6Um14R1l2QS1XajNwMk5mZHIzLWhhWmh2LTg5ZFdySjVZRlNiWmRPU3NKWER5U2xISkRLTXE3bldjaGo2SWdrVUdmNDExWXdFNGI0aDNSOUQ0aUNKaUg3c0pWeDdPU0RvZTRndQ?oc=5",
+        "desc": "[기업 DNA 대해부] 무신사 ② '10조 IPO' 문턱서 멈춘 시계···'라펠·직매입·보안' 세 겹의 숙제&nbsp;&nbsp;스마트비즈",
+        "date": "2026-12-20",
+        "brand": "29CM"
+      },
+      {
+        "title": "무신사, 입점 브랜드에 마케팅 노하우 교육…팬덤·협업 전략",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMZnlkNzZnYzVjYV9kbXRhRVRjUVJna2pEc0JvWHg1UTViWUxyN3VnaTZVeDVtVEpldVB3dHUydWxQN0VRUGtTSzNXTlFMUGNySjVwVkVZekNBbWgwWTRwZE4zcFp1VEFYQVHSAW9BVV95cUxOM29WalVDamgzSC1ZTzFhaDA0VzJINFZLcllPcEhXLTNnY3U4ZVRKbGk2RlNNN1pLWUpfRDctM3hySXRYaWhIUl9ScUxOdUFUWUpTdWlLTXVYM1B6elo0MEx2cXhaOHl1ZHQ1bmRnVm8?oc=5",
+        "desc": "무신사, 입점 브랜드에 마케팅 노하우 교육…팬덤·협업 전략&nbsp;&nbsp;머니투데이",
+        "date": "2026-12-18",
+        "brand": "29CM"
+      }
+    ],
+    "W컨셉": [
+      {
+        "title": "W컨셉 판매 1위 티셔츠…\"긴 여름에 패션 계절 경계 허물어져\"",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybWhwam9xUzhKMHYyaXFHemFFbVlaZ3JlRExBa19nUk9ScmNzeHBGYXVtVmhGcDROOGFXdE50RkhvRWE5WFlyT0hzRG5jdFU3MDlGMmg5aEVuckXSAWBBVV95cUxNNF9PRE5QOE11WkdNUnpLUk5ZZk01RHp6dHZWTWt0RkE5bC1iem9vSHdfNThqMVpIVjVzRy1sTzR5aF8zM09FTGdLZnl0SDUyQ3BxTy1xaWI2R1pfSWZPOTA?oc=5",
+        "desc": "W컨셉 판매 1위 티셔츠…\"긴 여름에 패션 계절 경계 허물어져\"&nbsp;&nbsp;연합뉴스",
+        "date": "2026-12-21",
+        "brand": "W컨셉"
+      },
+      {
+        "title": "34초에 1장씩 팔린 ‘이것’… W컨셉 올해 가장 많이 팔린 옷은",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YQk1ud29KVXBvUHo3QlBxS1FnZVpOQWVBdWNIVHo3bjhfSm5Ia1hyUWhsQWRIaDlsNWc1Tmt1NDhLNlBvcm1VMUFPQ0tmc1hB?oc=5",
+        "desc": "34초에 1장씩 팔린 ‘이것’… W컨셉 올해 가장 많이 팔린 옷은&nbsp;&nbsp;패션비즈",
+        "date": "2026-12-21",
+        "brand": "W컨셉"
+      },
+      {
+        "title": "34초에 1장 팔렸다…W컨셉 올해 최다 판매 품목은 '이것'",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94Sm1CRjAwMHdseU8tOEk4by1yaEdFUXN2dlFXZEtncUVZWUxjX2U3TE50VHE0VzAwOTRUaG1QcXNRaHBxbXMzUkljcXlFdk92RllfR1dXVDY3OTZSQjFoTGdqdzREa2s0Z1HSAW9BVV95cUxQNnJtejFfRUxSNDVVSU5kaGpBaldmbTBQZm9NaUUzS0FkNFZ2X3FvR3BZUVl6dlRwM1RRc2xNRUVVSmpIS0pDUklDWGotcENxUU9TRU5zZjRBRER5cDhRT2tyQnFLTy03a2ZyMXQxWXM?oc=5",
+        "desc": "34초에 1장 팔렸다…W컨셉 올해 최다 판매 품목은 '이것'&nbsp;&nbsp;머니투데이",
+        "date": "2026-12-21",
+        "brand": "W컨셉"
+      }
+    ],
+    "무신사": [
+      {
+        "title": "중고 패션 플랫폼 무신사 유즈드, 재고 상품도 취급",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tMmJuMElTWFpkV0pRdUNCZ1V3aDNUdTlqMHdLcmN5bGpWc0xnYUNweXA1Z3pFVnB2OEJNckkzQndqd09FVEkyUG9EVQ?oc=5",
+        "desc": "중고 패션 플랫폼 무신사 유즈드, 재고 상품도 취급&nbsp;&nbsp;재경일보",
+        "date": "2026-12-17",
+        "brand": "무신사"
+      },
+      {
+        "title": "무신사, 21일부터 이월상품 최대 90% 할인···‘개러지 세일’ 첫선",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54RU81eUVEbEpTRVZPczA5U0o4QmZGQlhFRmREamJBa1JWUjVicUxSSWtQY0lRMkRrUkpRZjEwTjBCaGd1NlR5ZlFHamtBYjVQTmcxRWJOOFJ3WlpTamRSM2FfS2NfU0ZjMFREYjJ5azdWeEsz?oc=5",
+        "desc": "무신사, 21일부터 이월상품 최대 90% 할인···‘개러지 세일’ 첫선&nbsp;&nbsp;캠페인 인사이트",
+        "date": "2026-12-21",
+        "brand": "무신사"
+      },
+      {
+        "title": "무신사, 중고 패션 플랫폼서 브랜드 이월 재고 판매..최대 90% 할인",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1Q0RyR2tVUGlGSmRZNlZRaEFqc1FzY21FQ1RSRkdaeGJweGtQREd3SnZYWTRQTWNxdVRDZWRZMUZwV3RPVnlTQkRoMXJTcnFKaktGRjg2WXpjV3BWbVRIam56eXNhX3FIU0NEVkRGM2VkSlg1ZUFyZg?oc=5",
+        "desc": "무신사, 중고 패션 플랫폼서 브랜드 이월 재고 판매..최대 90% 할인&nbsp;&nbsp;스포츠조선",
+        "date": "2026-12-17",
+        "brand": "무신사"
+      }
+    ]
   }
 }
