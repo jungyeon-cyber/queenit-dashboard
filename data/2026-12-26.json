@@ -1,0 +1,212 @@
+{
+  "collected_at": "2026-12-26",
+  "appstore": [
+    {
+      "app": "포스티",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "포스티",
+      "platform": "Android",
+      "updated": "2026년 12월 22일",
+      "recent_changes": ""
+    },
+    {
+      "app": "에이블리",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "에이블리",
+      "platform": "Android",
+      "error": "404 Client Error: Not Found for url: https://play.google.com/store/apps/details?id=com.ablyclothes.app&hl=ko"
+    },
+    {
+      "app": "지그재그",
+      "platform": "iOS",
+      "reviews": [],
+      "rating": null
+    },
+    {
+      "app": "지그재그",
+      "platform": "Android",
+      "error": "404 Client Error: Not Found for url: https://play.google.com/store/apps/details?id=com.kakaostyle.zigzag&hl=ko"
+    }
+  ],
+  "events": {
+    "posty": [
+      {
+        "title": "포스티 기획전",
+        "url": "https://posty.kr/events",
+        "source": "포스티",
+        "note": "앱 전용 — 상세 목록은 앱에서 확인"
+      }
+    ],
+    "ably": [
+      {
+        "title": "에이블리 기획전",
+        "url": "https://m.a-bly.com/exhibitions",
+        "source": "에이블리",
+        "note": "앱 전용 — 상세 목록은 앱에서 확인"
+      }
+    ],
+    "cm29": [
+      {
+        "title": "Event",
+        "url": "https://www.29cm.co.kr/store/event",
+        "source": "29CM"
+      }
+    ],
+    "wconcept": [
+      {
+        "title": "W컨셉 기획전",
+        "url": "https://www.wconcept.co.kr/Display/eventList",
+        "source": "W컨셉",
+        "note": "앱 전용 — 상세 목록은 앱에서 확인"
+      }
+    ]
+  },
+  "news": {
+    "포스티": [
+      {
+        "title": "'포스티' 인기상품",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QcE9PaXhzRHpQRTNEVFZkRnR4V2ExN2l5aW5hZ2JmdTVtOXRhTVdadTRHZDNNOFlQLTc5NWpXdHVXeHdQY3I0bUMtUHdFMWF5Q3ZxR19xRzNlYW1Yck5nbnV3SjBQcGZyMVBQU2xGMWZUNG1GeUE?oc=5",
+        "desc": "'포스티' 인기상품&nbsp;&nbsp;어패럴뉴스",
+        "date": "2026-12-21",
+        "brand": "포스티"
+      },
+      {
+        "title": "갑자기 추워졌다… 포스티, 중장년 겨울 아우터 최대 95% 할인",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DN3VrYllUMzBudFB2TjVjSjJtdEY5YWhFTWV6U2lweGI0QjNTOE9scDhMZGN4SUhOWGJ6enFNR29pbmx4bGxUQjhxZXY4RXRo?oc=5",
+        "desc": "갑자기 추워졌다… 포스티, 중장년 겨울 아우터 최대 95% 할인&nbsp;&nbsp;패션비즈",
+        "date": "2026-11-03",
+        "brand": "포스티"
+      },
+      {
+        "title": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGS1Rscy1BdkpZekROcC1ZRXJIYnNuM1lHUno2b1lBZTlGbW5VWlFHZW0zeWVQMWNqR1U1aWJfeW0wTlhvellUZjRHLVlCYXg1eERXZVltQW1NNUQxbG0ydGhiWUM5bjFYZnY0?oc=5",
+        "desc": "4050 패션 플랫폼 포스티, \"급추위에 중장년 겨울 아우터 선제 할인 돌입&nbsp;&nbsp;맥스무비",
+        "date": "2026-11-04",
+        "brand": "포스티"
+      }
+    ],
+    "에이블리": [
+      {
+        "title": "에이블리, 여성 패션 넘어 종합 스타일 커머스로 도약",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6RkszU2NSaEZheTBDY1lWX2RwOVNvb0ZNY2JhSmo3TmVINzl1TDBaR18zQzJsa3BveXNZbXBPTjB3YUxoOVAxTUdRM1JBWmYtRHE4b21FQVZPUHNvSmxhZzVSbmdCM1JFMmfSAW5BVV95cUxNUVJUNlFac3MteHI2TTRBaXpXbmsxWXd2S1hCVEw4bDZuR3BNLThwNUVRc1NMYVI5VXppV2NsUFEzcDlGdmJibkh2Qk1CLTY0dkZVWEVRWkUxUld4SDFKbDRXeEdKdXpuUFZzT0loQQ?oc=5",
+        "desc": "에이블리, 여성 패션 넘어 종합 스타일 커머스로 도약&nbsp;&nbsp;파이낸셜투데이",
+        "date": "2026-12-23",
+        "brand": "에이블리"
+      },
+      {
+        "title": "[패션브리핑] 에이블리, '2026 에이블리 어워즈' 개최 외",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnUktxQ1JRYmtNZEd1M1BNc3FzajZfLVRycGFiQkZha0d4M1ZLYkFnY3c1cHFmaDlOQUwzTkljWVpxb2FqWDIzSTBZYUdKaG9yQ2R2a3dSem9qT2hiS294REdVZENNUU1aOVE?oc=5",
+        "desc": "[패션브리핑] 에이블리, '2026 에이블리 어워즈' 개최 외&nbsp;&nbsp;서울파이낸스",
+        "date": "2026-12-23",
+        "brand": "에이블리"
+      },
+      {
+        "title": "올해 에이블리 베스트 상품은?",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYUzZ5VHQ3WnB5WnNhSXFiVmozbkwxYWs3a2JKWlVhMXpEdFhSY3hZTWM4YTBESjFBN0lsWl85czZqdDRuQW8zM2pOTzBsRFVtT2pQMEgwaWpxV1BqSDJZUFp1WEZyTWs0M092Nld5N2fSAXRBVV95cUxPQWpla3o4OU55RHFOMFJPemJwdzM5WkRydnVkUGI0UmJqS0pZcWtpTlFHZ0Jiek5TNGR6RWtEZndGbDY3TnFzaTFUcGdac3ktd1ZHNUtRQXQyZmNCbV8yMnVnLXRDc0MyYjR2bzgxMGdhcklIcg?oc=5",
+        "desc": "올해 에이블리 베스트 상품은?&nbsp;&nbsp;이뉴스투데이",
+        "date": "2026-12-23",
+        "brand": "에이블리"
+      }
+    ],
+    "지그재그": [
+      {
+        "title": "지그재그 \"뷰티 신상품 출시 채널로 부상\"",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aQWhBako5M0RPSmIwVW9QMkF4amh5N3lUc0RKVU1hZGx5cFFxU3NpZVNuR1h6TXV0b0NEUE5ucVVzLVdGMmFyYTk0bE9RUHM3bGlHOHBNRnJjZw?oc=5",
+        "desc": "지그재그 \"뷰티 신상품 출시 채널로 부상\"&nbsp;&nbsp;파이낸셜뉴스",
+        "date": "2026-12-24",
+        "brand": "지그재그"
+      },
+      {
+        "title": "선론칭 거래액 약 40% 성장… 지그재그 '직잭뷰티', 신상품 데뷔 무대로 부상",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wd3ZsU2I2dko1Wm9Ic1M1bE95THEyQXBrQS1jZ01JU3B3U01FMi1xLWM1S2NaX0h3SUNwMlJzT1czZUMtUUtlb2ZxcGs1TnpsWDF4U1F3VlVYdG9sRWdBU2d0OGNKTWN4cTJj?oc=5",
+        "desc": "선론칭 거래액 약 40% 성장… 지그재그 '직잭뷰티', 신상품 데뷔 무대로 부상&nbsp;&nbsp;맥스무비",
+        "date": "2026-12-24",
+        "brand": "지그재그"
+      },
+      {
+        "title": "지그재그, 뷰티 신상품 출시 채널로 부상…선론칭 거래액 40%↑",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZEFlMnhzeU5qSHV2NWMxNnQ4VW9rTGtwanpwVm9LU2x0NDJ2MHZtQ2NiOVFJVE1oWUJoazdXOHdEX3dQUWpzVmhfb1NLZGx3dmxPTUxyRmRrVWRUc0FmY0FwMWdXcW9qZHF0enRrY3pOdXRLWHpsbXRXVE9MUWdZNw?oc=5",
+        "desc": "지그재그, 뷰티 신상품 출시 채널로 부상…선론칭 거래액 40%↑&nbsp;&nbsp;이데일리",
+        "date": "2026-12-23",
+        "brand": "지그재그"
+      }
+    ],
+    "29CM": [
+      {
+        "title": "옷 잘 입는 법 알려줬더니 거래액 86% '쑥'…무신사 29CM의 남다른 콘텐츠 경쟁력",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uRzRJeVhkd3RGSUNFaWFkNlpLdE9KNW4wcExlUWRqSERwbU9aSmtaOGFWMFU1SWMyLUQzR2JNY3k3U1NTd25DSThTbFNwQ2U5dV9ZcGsxT3BnRDdRM3hVSjI4TThid9IBakFVX3lxTE5NR0VCbDJqdTZnbGhlTjdsRURxUUhCUmtTVGZRcWJfSW9IWm5JbVg5bUpBeHhnUndEOEgtWUNtcmtFaXBmWlIwVV8xcGNxS2hfU1dPZWZHWVJpSjZaNFhpdGs1QkluX08wUVE?oc=5",
+        "desc": "옷 잘 입는 법 알려줬더니 거래액 86% '쑥'…무신사 29CM의 남다른 콘텐츠 경쟁력&nbsp;&nbsp;테크M",
+        "date": "2026-12-24",
+        "brand": "29CM"
+      },
+      {
+        "title": "조만호 무신사 총괄대표, 29CM 정보 19만건 유출…광고 재소환",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIQjJyVkxPdVROMzE3RWE5QUYzQkdVaGNVWEZlSDVHWmt4Tl94UFpmaUMyVllsUU9LT2VobTZ4dkx0Si15TzcwZnJRRHFvWEowVWRiekhDVHFrTmtqS19TOWtOMTJzXzTSAWtBVV95cUxNNE4xZkxpMUo4bVFYbWhoVDlua3NQRVpkZkprbmZiQ0hJdnZURmtXRkFDbU9OSEtKYmNRX1RfT1A5cmV6aUtpOTAydTdRSE13MWNDWmRjTS1nM1FlLVVrbnpHeGRFODZsMmJkTQ?oc=5",
+        "desc": "조만호 무신사 총괄대표, 29CM 정보 19만건 유출…광고 재소환&nbsp;&nbsp;CEO저널",
+        "date": "2026-12-25",
+        "brand": "29CM"
+      },
+      {
+        "title": "무신사, 메타 AI 에이전트 '뮤즈' 국내 론칭 파트너로 참여 무신사·29CM 2만여 개 브랜드 연동 추진",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKblQ0b01qZi1FN0p2bVlETlZ4SW9WUExJeFM1ZVNQYlJTNTBUYl9CMG9zSWpGclpJekE0MG55SS1xRHdISWthSUR0cUttUW5fcVZyQmFIcWlPbEgxRHVJOQ?oc=5",
+        "desc": "무신사, 메타 AI 에이전트 '뮤즈' 국내 론칭 파트너로 참여 무신사·29CM 2만여 개 브랜드 연동 추진&nbsp;&nbsp;무신사",
+        "date": "2026-12-10",
+        "brand": "29CM"
+      }
+    ],
+    "W컨셉": [
+      {
+        "title": "W컨셉 판매 1위 티셔츠…\"긴 여름에 패션 계절 경계 허물어져\"",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybWhwam9xUzhKMHYyaXFHemFFbVlaZ3JlRExBa19nUk9ScmNzeHBGYXVtVmhGcDROOGFXdE50RkhvRWE5WFlyT0hzRG5jdFU3MDlGMmg5aEVuckXSAWBBVV95cUxNNF9PRE5QOE11WkdNUnpLUk5ZZk01RHp6dHZWTWt0RkE5bC1iem9vSHdfNThqMVpIVjVzRy1sTzR5aF8zM09FTGdLZnl0SDUyQ3BxTy1xaWI2R1pfSWZPOTA?oc=5",
+        "desc": "W컨셉 판매 1위 티셔츠…\"긴 여름에 패션 계절 경계 허물어져\"&nbsp;&nbsp;연합뉴스",
+        "date": "2026-12-21",
+        "brand": "W컨셉"
+      },
+      {
+        "title": "34초에 1장씩 나간 ‘이것’… W컨셉서 올해 가장 많이 팔린 옷은?",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YQk1ud29KVXBvUHo3QlBxS1FnZVpOQWVBdWNIVHo3bjhfSm5Ia1hyUWhsQWRIaDlsNWc1Tmt1NDhLNlBvcm1VMUFPQ0tmc1hB?oc=5",
+        "desc": "34초에 1장씩 나간 ‘이것’… W컨셉서 올해 가장 많이 팔린 옷은?&nbsp;&nbsp;패션비즈",
+        "date": "2026-12-21",
+        "brand": "W컨셉"
+      },
+      {
+        "title": "W컨셉, ‘W Only’로 디자이너 브랜드 키웠다",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpOEFMNGxWVHNzOVoxT2txOHg5Yi05dTN3aWdYa29FaWhhLTZsVUF0cmwzYXlvNGZZbWxLTUk3dEVRSXMzTi0xc1pPVWIxR3Y1T2FZck1yVmdyUlpEcW54aWY2akdsU2h0TUxIc3FXdWNDU3B2T0otZzln?oc=5",
+        "desc": "W컨셉, ‘W Only’로 디자이너 브랜드 키웠다&nbsp;&nbsp;패션포스트",
+        "date": "2026-12-22",
+        "brand": "W컨셉"
+      }
+    ],
+    "무신사": [
+      {
+        "title": "패션 플랫폼에서 IP 플랫폼으로…무신사, 협업 거래액 184억원",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lMG1fVkxHT0xhS0YwOGhZM05CSmVhMXFaNXlWT19TOGlzdzgzWXVndzVVTmlzN0R1bC1ZMGNZU24yOF9NaGs1R2o5cTJGUTdrN3B0blVOT2hqU2F6Sm8yMC05UzcwS0FxdUhVWWhfZUNwWEXSAXdBVV95cUxNb2tMVmR4dGxpVkxKbHZNVnc4VUszYzBBRVBaWlQ1TDZUUURDQWVEcFV4V3BsUFhXTEZUU3BUV25ZbnRfWnZMcGpPSlZseWpHR0pIaVFXc3VkcmhwcXY3c0dLb1M3OVRZeTVCVUFpNG8ydllkQ0RBcw?oc=5",
+        "desc": "패션 플랫폼에서 IP 플랫폼으로…무신사, 협업 거래액 184억원&nbsp;&nbsp;핀포인트뉴스",
+        "date": "2026-12-22",
+        "brand": "무신사"
+      },
+      {
+        "title": "강남·명동 편집숍 문 닫는 무신사…신발·뷰티에 힘준다",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVjlJVURQOUIweGRSQTNSUHhnUFZpTS1zZEdQejJYWHRWTTF5VENpQnBYeFQwZTdYUXJlaEVlWVVPWHdMYzRmUUY2SEE5ci12dVFNeVJfdDd6M2RlUlVQSUh2bm5STEp4S2FUS1M0UUoxSXF4T2tDOUVGcUoyODF5Zg?oc=5",
+        "desc": "강남·명동 편집숍 문 닫는 무신사…신발·뷰티에 힘준다&nbsp;&nbsp;이데일리",
+        "date": "2026-12-24",
+        "brand": "무신사"
+      },
+      {
+        "title": "패션 플랫폼 넘어 글로벌 유통 거점으로… 무신사, 성장 무대 넓힌다",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9reEgteTZVSVpXOWd4a1diSVFOdFRqdUxnVWZ5b0ItaU5nMWdGMkN5NmJxeGl0c1lKSEVLUkdwNXNhSlVDbDFkVlVFNVFmTW1yd0RORDd1Q1JmcFhhUFN6SjJwLVNpajg3THc?oc=5",
+        "desc": "패션 플랫폼 넘어 글로벌 유통 거점으로… 무신사, 성장 무대 넓힌다&nbsp;&nbsp;천지일보",
+        "date": "2026-12-08",
+        "brand": "무신사"
+      }
+    ]
+  }
+}
